@@ -28,6 +28,8 @@ Chapter 1 now ends on the wrong path. Chapter 2 became the flashback in `Novel/C
 - **Chapter 3** (Elias dies in Cusco) is outline only. It becomes its own chapter, **The City of Moon's Shadow**, right after **The Man in the Woods**, opening on the Craftsman's line.
 
 ## 6. Draft new chapters in order
+Progress: Chapter 2 (The Forsaken Village) drafted 2026-12-19. Next: Chapter 3, The Heart of the Spores.
+
 Draft from the working chapter list, starting with **The Forsaken Village** and **The Heart of the Spores**, which the anime has already defined (see `Series_Status.md`).
 
 ## 7. Keep the progress page current

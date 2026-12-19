@@ -23,7 +23,7 @@ Dream Katcher is a novel, later to be made into a game. It is also being adapted
 
 ## Folder layout (`2D/Story/`)
 - `Novel/Shorthand.txt`: the 16-chapter outline, rewritten from `Proposed_Outline.md` (the old 8-chapter outline is `Novel/Shorthand_old.txt`)
-- `Novel/Chapter_01.txt` (The New Moons Rise) and `Novel/Chapter_04.txt` (Ashes, holding the old Chapter 2 as a flashback): drafted prose. Files are numbered by the 16-chapter list, so Chapters 2 and 3 are still to write.
+- `Novel/Chapter_01.txt` (The New Moons Rise), `Novel/Chapter_02.txt` (The Forsaken Village) and `Novel/Chapter_04.txt` (Ashes, holding the old Chapter 2 as a flashback): drafted prose. Files are numbered by the 16-chapter list; Chapter 3 is still to write.
 - `Novel/Draft_00.txt`: the oldest draft, with Chapter 1 and the opening of the village journey
 - `Characters/`: character sheets
 - `Notes/`: setting, Craftsman and dreamcatcher notes
