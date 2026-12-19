@@ -1,0 +1,32 @@
+# Refactor plan
+
+Ordered tasks for moving the story toward `Proposed_Outline.md`. Paths are relative to the repository root (`Dream_Katcher/`). Ask the author before deleting anything, and before writing chapters that depend on a decision marked *recommended* or *open* in `Decisions.md`.
+
+## 1. Merge the story folders
+- Make `2D/Story/` the only story folder.
+- Top-level `Story/` holds:
+  - character sheets identical to `2D/Story/Characters/`
+  - an older six-chapter `Novel/Shorthand.txt`
+  - a `Novel/Draft_00.txt` that differs from the 2D copy only by two author comments ("what the hell is arriving?" and "How fast can trees grow?") and the spelling "pillow-case"
+- Suggested approach: copy the two author comments into the 2D draft or a notes file, then remove or archive `Story/`. Confirm with the author first.
+- Remove the duplicate `2D/Story/Novel/Ch01.txt` (same text as `Chapter_01.txt`).
+
+## 2. Confirm the recommended decisions
+Ask the author to confirm or change the **recommended** items in `Decisions.md` (the fire, the voice, the Craftsman's fall, the confession). Then move them into the Settled section.
+
+## 3. Apply the continuity fixes
+Work through `Continuity.md`: Elias, the cloud-forest wildlife, ages, the cabin history, and the character sheet additions.
+
+## 4. Replace the outline
+Rewrite `2D/Story/Novel/Shorthand.txt` from `Proposed_Outline.md`, using the working chapter list. Keep the old outline as `Shorthand_old.txt` or in git history.
+
+## 5. Restructure the drafted prose
+- **Chapter 1** stays the opening. Fold in the walk to the village (from the old Draft_00 "To the Market" opening) so the chapter ends on the wrong path.
+- **Chapter 2** ("Whispers of the Past") becomes flashback material inside the **Ashes** chapter, triggered by the burned cabin. Mostly a move: add framing in the present (Katcher in the ashes) and cut whatever only works as a standalone chapter.
+- **Chapter 3** (Elias dies in Cusco) is outline only. Write it as a flashback inside **The Man in the Woods**, triggered by the Craftsman.
+
+## 6. Draft new chapters in order
+Draft from the working chapter list, starting with **The Forsaken Village** and **The Heart of the Spores**, which the anime has already defined (see `Series_Status.md`).
+
+## 7. Keep the progress page current
+After each milestone, update the timeline page (https://claude.ai/artifact/YVbimTk9PMFt2dfj3cf2ab): writing progress, the proposed beats, and the settled loose ends.
