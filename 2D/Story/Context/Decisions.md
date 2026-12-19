@@ -17,7 +17,8 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 - **Colonel Ramirez is adopted** (2026-12-19). Sarah (Katcher's mother) and Lucid's mother die on the same high-risk mission, authorized by Colonel Ramirez, when the boys are three. Ramirez carries the guilt. This is the shared wound between Katcher and Lucid (beat at about 62%).
 - **The collapse was very, very long ago** (2026-12-19). The debris from the moon's collision has long since settled into a faint ring around the Earth. Nobody alive remembers the world before it; history books, the few that remain, describe it. Air travel and the old technology are gone (which is what makes the government's hidden satellites matter), so Chapter 2's plane to Cusco becomes an overland journey.
 - **The wife's working name is Amaya** (2026-12-19). The author may still change it.
-- **The Old Woman** at the village market (from the series) knew Elias and young Katcher from their market trips. That is why she recognizes him.
+- **The Old Woman** at the village market (from the series) knew Elias and young Katcher from their market trips. That is why she recognizes him. She does **not** know about the dream realm (2026-12-19); her worried look is her sensing he's in danger. Something more could be added later.
+- **Katcher did not cause the violet mushrooms** (2026-12-19), but he questions whether he did: they came up the night his dreams began, and he scatters seeds and spores through the forest every season. That doubt is why he turns down the village's home.
 
 ### Mysteries
 - **The violet mushrooms** grow where the dream realm leaks into the waking world. (They came from the anime and are now canon.)
