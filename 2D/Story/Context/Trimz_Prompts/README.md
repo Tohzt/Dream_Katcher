@@ -11,6 +11,7 @@ These are the prompts **as written in the planning sessions**. The author may ha
 | `Episode_01b_Whispers_of_the_Past.md` | Chapter 2 episode (between Ep 1 and Ep 2), Segments 1–4 | Released |
 | `Episode_02_The_Forsaken_Village.md` | Ep 2, Segments 1–4 | Released |
 | `Episode_03_Ashes.md` | Ep 3, Segments 1–4 | Released |
+| `Episode_04_The_Man_in_the_Woods.md` | Series Chapter 5, Segment 1 | In progress |
 
 Chapter 2 ("Whispers of the Past") is written as `Episode_01b_Whispers_of_the_Past.md`, placed between Episodes 1 and 2. Next up: Chapter 3 ("The City of Moon's Shadow"). Add each new episode here as `Episode_NN_Title.md` once its prompts are written, and update `../Series_Status.md`.
 
