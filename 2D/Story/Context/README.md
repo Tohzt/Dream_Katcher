@@ -6,7 +6,7 @@ Start here. These files hold the decisions and plans for refactoring the Dream K
 Dream Katcher is a novel, later to be made into a game. It is also being adapted as a short anime series on Trimz (trimz.tv), released as about one minute per episode.
 
 ## Canon rules
-1. **`2D/Story/` is the canonical story folder.** The older top-level `Story/` folder will be merged into it (see `Refactor_Plan.md`).
+1. **`2D/Story/` is the only story folder.** The older top-level `Story/` folder was merged into it on 2026-12-19 and archived in `Archive/`.
 2. **`Decisions.md` overrides older notes.** If a character sheet, outline or draft disagrees with a settled decision, the decision wins and the file should be updated.
 3. **Open decisions stay open.** Don't write a chapter that commits to an option marked *open*; ask the author first.
 4. **Some notes were drafted with ChatGPT** (`Novel/The_Shattered_Tether.txt`, `Characters/Father.txt`, `Notes/The_Craftsman.txt`). Treat them as idea material, not canon, unless `Decisions.md` adopts a point from them.
@@ -23,10 +23,11 @@ Dream Katcher is a novel, later to be made into a game. It is also being adapted
 
 ## Folder layout (`2D/Story/`)
 - `Novel/Shorthand.txt`: the current 8-chapter outline (to be replaced by the reshaped outline)
-- `Novel/Chapter_01.txt`, `Novel/Chapter_02.txt`: drafted prose (`Ch01.txt` duplicates Chapter 1 with different line wrapping)
+- `Novel/Chapter_01.txt`, `Novel/Chapter_02.txt`: drafted prose
 - `Novel/Draft_00.txt`: the oldest draft, with Chapter 1 and the opening of the village journey
 - `Characters/`: character sheets
 - `Notes/`: setting, Craftsman and dreamcatcher notes
+- `Archive/`: superseded files (the old top-level `Story/` folder and the duplicate `Ch01.txt`). Not canon.
 
 ## Progress page
 A visual timeline (story pulse chart, writing and animation progress, open questions form) lives at https://claude.ai/artifact/YVbimTk9PMFt2dfj3cf2ab. It is private to the author.

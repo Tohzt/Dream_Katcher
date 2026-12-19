@@ -2,7 +2,7 @@
 
 Ordered tasks for moving the story toward `Proposed_Outline.md`. Paths are relative to the repository root (`Dream_Katcher/`). Ask the author before deleting anything, and before writing chapters that depend on a decision marked *recommended* or *open* in `Decisions.md`.
 
-## 1. Merge the story folders
+## 1. Merge the story folders (done 2026-12-19)
 - Make `2D/Story/` the only story folder.
 - Top-level `Story/` holds:
   - character sheets identical to `2D/Story/Characters/`
