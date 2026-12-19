@@ -20,7 +20,9 @@ Work through `Continuity.md`: Elias, the cloud-forest wildlife, ages, the cabin 
 ## 4. Replace the outline (done 2026-12-19)
 Rewrite `2D/Story/Novel/Shorthand.txt` from `Proposed_Outline.md`, using the working chapter list (now 16 chapters). The old outline is kept as `Shorthand_old.txt`.
 
-## 5. Restructure the drafted prose
+## 5. Restructure the drafted prose (done 2026-12-19)
+Chapter 1 now ends on the wrong path. Chapter 2 became the flashback in `Novel/Chapter_04.txt` (Ashes), with the present-day frame written around it: the ruin, the tin box, losing Elias twice, the white dreamcatcher, the Craftsman. The originals are in `Archive/`.
+
 - **Chapter 1** stays the opening. Fold in the walk to the village (from the old Draft_00 "To the Market" opening) so the chapter ends on the wrong path.
 - **Chapter 2** ("Whispers of the Past") becomes flashback material inside the **Ashes** chapter, triggered by the burned cabin. Mostly a move: add framing in the present (Katcher in the ashes) and cut whatever only works as a standalone chapter.
 - **Chapter 3** (Elias dies in Cusco) is outline only. It becomes its own chapter, **The City of Moon's Shadow**, right after **The Man in the Woods**, opening on the Craftsman's line.
