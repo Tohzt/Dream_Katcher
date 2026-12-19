@@ -2,7 +2,7 @@
 
 The goal: tension that **builds**. Each loss is deeper than the last, there is exactly **one absolute low** (the Craftsman falls, about 78%) and **one absolute high** (Katcher against Lucid, about 96%), and Act III climbs without a dip.
 
-Intensity runs from −1 (loss, grief) to +1 (tension, triumph). Position is the share of the whole story. Source: **A** = the author's event (possibly moved), **C** = Claude's suggestion, **R** = recommended and awaiting confirmation (see `Decisions.md`).
+Intensity runs from −1 (loss, grief) to +1 (tension, triumph). Position is the share of the whole story. Source: **A** = the author's event (possibly moved), **C** = Claude's suggestion, **R** = Claude's recommendation, confirmed by the author on 2026-12-19 (see `Decisions.md`).
 
 ## Shape rules
 - The early tragedies stay smaller than the later ones: cabin −0.55, then Elias −0.7, then the wife −0.85, then the Craftsman −1.0.
@@ -25,7 +25,7 @@ Intensity runs from −1 (loss, grief) to +1 (tension, triumph). Position is the
 | 18 | Titus pulls him out; the villagers are alive | +0.6 | A | **The series is here** |
 | 20 | Back underground to the heart of the spores Hiro pointed to | +0.5 | C | Settled |
 | 22 | The village is saved | +0.7 | A | Act I high point |
-| 25 | The cabin in ashes | −0.55 | A | The nightmares burned it (R) |
+| 25 | The cabin in ashes | −0.55 | A | The nightmares burned it; the Craftsman let it happen (R) |
 
 ### Act II, first half (25–50%): the mentor and the power
 | % | Beat | Int. | Src | Notes |
@@ -45,7 +45,7 @@ Intensity runs from −1 (loss, grief) to +1 (tension, triumph). Position is the
 |---|---|---|---|---|
 | 54 | The Craftsman is fading; nightmares leak through the broken moon | −0.35 | C | |
 | 58 | A sabotaged mission: Lucid sees through Katcher's eyes | +0.6 | C | From Lucid's sheet |
-| 62 | A shared wound with Lucid | −0.4 | C | Open: only if the Colonel Ramirez idea is adopted |
+| 62 | A shared wound with Lucid | −0.4 | C | Colonel Ramirez adopted: their mothers died on the same mission |
 | 66 | Lucid unmasked; he escapes with a dreamcatcher | +0.75 | C | |
 | 70 | The night she died: the full memory returns | −0.85 | A | From Katcher's sheet, moved here |
 | 72 | The Craftsman's confession: he let the cabin burn and used her voice. Katcher refuses the mantle | −0.75 | R | Grief plus betrayal drive the refusal |
@@ -55,7 +55,7 @@ Intensity runs from −1 (loss, grief) to +1 (tension, triumph). Position is the
 ### Act III (78–100%): one continuous climb
 | % | Beat | Int. | Src | Notes |
 |---|---|---|---|---|
-| 82 | Katcher chooses the power willingly | +0.2 | C | |
+| 82 | The Craftsman's spirit returns once to pass on the power; Katcher chooses it willingly | +0.2 | A/C | Then he is gone for good |
 | 86 | Her voice, clear at last; the Craftsman is gone, so it must be her | +0.45 | A/R | The voice pays off |
 | 90 | Into the broken moon with Titus and Hiro | +0.65 | C | |
 | 93 | Titus spends the pendant's last power | +0.85 | C | |
@@ -71,7 +71,7 @@ Numbering will change while drafting. Use the titles to keep track.
 2. **The Forsaken Village**: the empty village, the cellar, Hiro, Titus
 3. **The Heart of the Spores**: the rescue
 4. **Ashes**: the burned cabin, with the Chapter 2 flashback
-5. **The Man in the Woods**: the Craftsman, with the Chapter 3 flashback
+5. **The Man in the Woods**: the Craftsman, with the Chapter 3 flashback (awaiting confirmation: Claude recommends giving Chapter 3 its own chapter right after this one; see `Decisions.md`)
 6. **The First Mission**: time manipulation
 7. **The Stranger**: Lucid arrives
 8. **Hiro**: the midpoint reveal

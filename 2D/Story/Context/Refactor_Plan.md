@@ -11,7 +11,7 @@ Ordered tasks for moving the story toward `Proposed_Outline.md`. Paths are relat
 - Suggested approach: copy the two author comments into the 2D draft or a notes file, then remove or archive `Story/`. Confirm with the author first.
 - Remove the duplicate `2D/Story/Novel/Ch01.txt` (same text as `Chapter_01.txt`).
 
-## 2. Confirm the recommended decisions
+## 2. Confirm the recommended decisions (done 2026-12-19)
 Ask the author to confirm or change the **recommended** items in `Decisions.md` (the fire, the voice, the Craftsman's fall, the confession). Then move them into the Settled section.
 
 ## 3. Apply the continuity fixes
