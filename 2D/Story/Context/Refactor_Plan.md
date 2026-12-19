@@ -14,8 +14,8 @@ Ordered tasks for moving the story toward `Proposed_Outline.md`. Paths are relat
 ## 2. Confirm the recommended decisions (done 2026-12-19)
 Ask the author to confirm or change the **recommended** items in `Decisions.md` (the fire, the voice, the Craftsman's fall, the confession). Then move them into the Settled section.
 
-## 3. Apply the continuity fixes
-Work through `Continuity.md`: Elias, the cloud-forest wildlife, ages, the cabin history, and the character sheet additions.
+## 3. Apply the continuity fixes (done 2026-12-19)
+Work through `Continuity.md`: Elias, the cloud-forest wildlife, ages, the cabin history, and the character sheet additions. (Chapter 2's suspended cabin and mountain-pine opening are fixed in step 5, when it becomes the Ashes flashback.)
 
 ## 4. Replace the outline
 Rewrite `2D/Story/Novel/Shorthand.txt` from `Proposed_Outline.md`, using the working chapter list. Keep the old outline as `Shorthand_old.txt` or in git history.

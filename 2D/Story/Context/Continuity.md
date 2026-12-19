@@ -1,8 +1,10 @@
 # Continuity fixes
 
+**Applied on 2026-12-19** (character sheets and Chapter 1). Kept as a record of what changed and why.
+
 Specific changes the existing files need so they match `Decisions.md`. Paths are relative to `2D/Story/`.
 
-## `Novel/Chapter_01.txt` (and its duplicate `Novel/Ch01.txt`)
+## `Novel/Chapter_01.txt` (its duplicate `Ch01.txt` is now archived)
 - **Wildlife:** replace North American animals with cloud-forest ones.
   - "deer shedding their velvet antlers" → for example, red brocket deer or tapirs
   - "beavers tirelessly repairing their dams" → for example, giant otters, or oropendolas weaving hanging nests

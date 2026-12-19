@@ -1,5 +1,5 @@
 Name:			Lucid - Antagonist
-Age:			Identical to Katcher (16-22)
+Age:			33, identical to Katcher (born the same second)
 Status:		Loved by many
 Location:	Wealthy Traveler - somehow always near Katcher
 
@@ -19,6 +19,10 @@ Flaws:
 	Pride - Believes that he is destined to rule by means of birth-rite
 	Selfish - Unwilling to part with anything that is "his"
 
+
+Shared wound (adopted 2026-12-19):
+	His mother died on the same high-risk mission as Katcher's mother, Sarah,
+	authorized by Colonel Ramirez, when both boys were three. See Father.txt.
 
 Struggles:
 	The desire to be loved conflicts with the lust for power

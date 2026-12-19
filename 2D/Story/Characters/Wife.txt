@@ -1,4 +1,4 @@
-Name:			TBD
+Name:			TBD (placeholder: Amaya; not Sarah, which is Katcher's mother)
 Age:			Same as Katcher
 Status:		Dead
 Location:
@@ -7,6 +7,10 @@ Backstory:
 	Her and Katcher met when they were kids. But their paths separated for years 
 before they mat eachother again in the military.
 	It is her voice that Katcher hears.
+		- The Craftsman has also been using her voice to steer him. Whether the
+		  early calls were her or him is left to the reader.
+		- In Act III, after the Craftsman is gone, Katcher hears her clearly. Then
+		  it can only be her.
 
 Flaws:
 	Self-sacrificing. She gave her life to save Katcher before the story begins.

@@ -5,9 +5,12 @@ Location: (beginning) Tent/Cabin
 	- Beg: Tent/Cabin - Deliberately removed from society
 
 Backstory:
-	Has no known family
+	Has no living family. His mother, Sarah, died when he was three; his
+	father, Elias, died in Cusco.
 	Few Friends, but those that he has are close
-	Left society 5 years before the story begins
+	Left society 5 years before the story begins (going on the run with his
+	wife); he has lived at the cabin since she died 3 years ago. The cabin is
+	much older: he started it with Elias when he was a boy.
 	Dreams of being a hero
 	Willing to help others at his own expense
 		- Dealing with the desire to be alone and the need to help others
@@ -19,6 +22,10 @@ Tragic History:
 	Katcher didn't abandon society alone. After finding out about secret 
 	government plans, he and his late wife were forced on the run for their 
 	lives.
+	The secret: after the collapse the government hid that many satellites
+	were still live and that it could compute and broadcast again, while
+	the world fell into chaos. Katcher knows how many lives that technology
+	could have saved. (Full note in Context/Decisions.md.)
 	Their survival experience and training made this easy for a couple years.  
 	They were eventually discovered (fighting in a resistance?) and she died 
 	sacrificing herself so Katcher could escape.
@@ -27,7 +34,15 @@ Tragic History:
 	He doesn't frequent the nearby villages as often as he used to. 
 
 Flaws:
+	Repression - pushes the memory of his wife's death down until it leaks
+	out through his dreams
+	Avoidance - keeps constantly busy so his mind can't wander
+	Isolation - hides from grief by hiding from people
 
 Struggles:
+	The desire to be alone against the need to help others
+	Remembering against forgetting
 
 Spoilers:
+	He takes the Craftsman's power, hands the bridge to Lucid, and lives apart
+	by choice as a sacrifice. He rebuilds the cabin, with Titus.
