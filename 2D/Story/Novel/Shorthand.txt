@@ -1,75 +1,152 @@
+Dream Katcher: novel outline (16 chapters)
+==========================================
+Rewritten 2026-12-19 from Context/Proposed_Outline.md. The previous 8-chapter
+outline is kept as Shorthand_old.txt. Context/Decisions.md overrides anything
+here. Percentages are each beat's place in the whole story.
+
+
+ACT I: THE HIDDEN LIFE BREAKS OPEN
+==================================
+
 Chapter 1: The New Moons Rise
 -----------------------------
-- Introduce Katcher and his secluded life in the forest, finding solace in nature.
-- Establish the voice in his dream waking him up and the mysterious bloodstain on his pillowcase, hinting at the connection between his dreams and reality.
-- Depict Katcher's deep bond with the natural world and his cabin, a sanctuary from his painful past.
-- Plant the seeds of his connection to the dream world through his encounters with wildlife and the voice in his dreams.
+- The broken moon and its faint ring of debris: the collapse was very long ago.
+- Katcher wakes bleeding while a woman's voice begs him to wake up. By morning
+  only a spot of blood on the pillowcase remains. (2%)
+- Morning in the cloud forest: coffee on the wood stove, meditation at sunrise,
+  the wildlife's strange familiarity, Titus at his side. (5%)
+- The cabin between the four Kapoks, started with Elias, finished alone.
+- Lost time: the voice again, the coffee ice cold, the sun hasn't moved. He
+  blames the mushrooms the old woman at the market sold him. (7%)
+- A month of dreams every night. Afraid he is losing his mind, he sets out for
+  the village with nothing he needs to buy. (old Chapter 4)
+- The path is wrong: the forest no longer feels familiar. (10%)
 
-
-Chapter 2: Whispers of the Past
+Chapter 2: The Forsaken Village
 -------------------------------
-- Flashback to Katcher's childhood, where he begins to realize the significance of his dreams.
-- Explore his relationship with his father, who also shares a strong connection to the dream world.
-- Show how his father's dreams guide them to discover the location for the cabin, perhaps through a dream of the four trees.
-- Illustrate the transformative power of dreams and the magical elements tied to their connection with the natural world.
+- The village is empty: doors open, the market abandoned, no one answers. (12%)
+- Smoke from an underground room. The violet spores nearly kill him. (14%)
+- Dream realm: the villagers walk in a trance into the cellar. A white dog,
+  Hiro, points him toward the source of the spores. (16%)
+- Titus drags him out of the smoke. The villagers are alive below. (18%)
+
+Chapter 3: The Heart of the Spores
+----------------------------------
+- With a wet cloth over his face, he goes back underground and destroys the
+  source Hiro pointed to. (20%)
+- He carries the villagers out. The old woman from the market knew Elias and
+  young Katcher from their market trips: "the boy from the woods."
+- The village is saved and offers him a home. He turns it down and heads back
+  to the cabin. (22%, the high point of Act I)
+
+Chapter 4: Ashes
+----------------
+- The cabin is burned to the ground, the four Kapoks charred. (25%)
+  - Nightmares leaking through set the fire. The Craftsman saw it coming and
+    let it happen. (Katcher doesn't know this yet.)
+- In the ruins, a tin box: Elias's sketch of the cabin, a note on the back, and
+  Amaya's wedding ring (left unexplained).
+- Flashback (old Chapter 2): Elias's dream of four young Kapoks, Sarah's death,
+  the journey from Cusco, building the cabin summer after summer. (27%)
+- Losing him twice: the cabin was the last thing he had of his father. Titus
+  pulls him back. (29%)
+- At dawn, salvage. One dreamcatcher survived untouched and pure white: it is
+  dream-touched and can't burn.
+- They set out for the village after all. A hooded man waits on the trail, and
+  Titus wags his tail.
 
 
-Chapter 3: The City of Moon's Shadow
+ACT II, FIRST HALF: THE MENTOR AND THE POWER
+============================================
+
+Chapter 5: The Man in the Woods
+-------------------------------
+- Katcher doesn't trust the man and suspects him of the fire. (32%)
+- The Craftsman speaks of things nobody should know. Ends on: "I know your
+  past." (He watched Elias but never met him.)
+
+Chapter 6: The City of Moon's Shadow
 ------------------------------------
-- Uncover the fallout between Katcher and his father, potentially triggered by Katcher's desire to join the military against his father's wishes. Reveal the tragic fate of Katcher's father in the city overrun by criminals, which drives Katcher's thirst for revenge.
-- Explore Katcher's inner conflict as he abandons his military mission to seek justice for his father, suppressing his connection to the dream world in his single-minded pursuit.
+- Opens on the Craftsman's words, then goes back. (35%)
+- The falling-out: Katcher joins the military against his father's wishes.
+- Elias is killed in Cusco, a city overrun by criminals.
+- Katcher abandons his military mission to hunt down the men responsible,
+  suppressing his connection to the dream world.
+- Back in the present, with the Craftsman.
 
-
-Chapter 4: The journey to the village
--------------------------------------
-- Things are changing. The path doesn't seems as familiar as it once was. 
-
-
-Chapter 5: The forsaken village
--------------------------------
-- Katcher arrives to an abandoned village
-- Tries to find out what happened and where everyone went.
-- Eventually finds an underground room/basement
-- Toxins in this underground dwelling nearly kill Katcher.
-  - Triggers a dreamstate game experience
-  - Death avoided when Titus saves Katcher from the smoke. 
-    - Introduces the idea that Titus/Hiro is looking out for Katchers wellbeing
-- Katcher finds out what happened in his dreamstate.
-- Resolves conflict and rescues the village. 
-- Heads back to the cabin
-
-
-Chapter 6: Cabin in Flames
---------------------------
-- Katcher returns to find all of his belongings scorched.
-  - Perhaps it was the craftsman who burned down the cabin
-  - Or even Lucid..
-- Katcher in enraged. Everything he cared for has been taken away.
-- Titus is there to comfort Katcher at the burned cabin
-  - This is a reminder to Katcher that there is always soemthing to fight for.
-- They salvage what they can and prepage to go back to the village.
-  - As the saviors, they would be welcomed to stay in the village indefinitely.
-- Upon leaving, they are greeted by the Craftsman (not fully revealed)
-
-
-Chapter 7: The man in the woods
--------------------------------
-- Katcher isn't sure if this man is to be trusted. 
-  - Suspicious that he may gave caused the fire.
-- Craftsman tells Katcher about his past, things nobody should know.
-- A mission is offered. Craftsman needs something of Katcher, but this is more
-  of a test for the Craftsman to be sure that Katcher is the true savior. 
-- Craftsman brings Katcher to his part of the woolds
-- This location is too close to the cabin for Kattcher to not have known about it. 
-- Craftsman reveals the first bit of magic - manipulation of time. 
-
-
-Chapter 8: The First Mission
+Chapter 7: The First Mission
 ----------------------------
-- This is a test from the Cratsman for Katcher to learn to use this new ability.
-- Minimal powers at first, Katcher can use his time manipulation navigate and 
-  overcome obstacles. 
-  - Growing a tree to bridge a gap
-  - Rusting a lock to break it open
-- Something along this mission triggers another dreamstate encounter. 
+- The Craftsman's hidden place, too close to the cabin for Katcher to have
+  missed it. (38%)
+- The first magic: time bends. (41%)
+- A test, as much for the Craftsman as for Katcher: is he the one?
+  - Growing a tree to bridge a gap. Rusting a lock to break it open.
+  - Something on the mission triggers another dream state. (44%)
 
+Chapter 8: The Stranger
+-----------------------
+- Lucid arrives as a charming, wealthy traveler. Everyone loves him. He is part
+  of the world before he is a threat. (47%)
+
+Chapter 9: Hiro
+---------------
+- The midpoint: Katcher is killed, and time rewinds. He sees the pendant glow
+  and Titus's fur turn white. Titus is Hiro, and he has been undoing Katcher's
+  deaths all along. (50%)
+
+
+ACT II, SECOND HALF: EVERYTHING GETS WORSE
+==========================================
+
+Chapter 10: Sabotage
+--------------------
+- The Craftsman is fading. His sight fails, and nightmares leak through the
+  broken moon. (54%)
+- Lucid, who can see into Katcher's life whenever the Craftsman intervenes,
+  turns a mission into a trap. (58%)
+- A shared wound: Lucid's mother died on the same mission as Sarah, authorized
+  by Colonel Ramirez, when both boys were three. (62%)
+
+Chapter 11: Lucid Unmasked
+--------------------------
+- Katcher catches Lucid inside his dream. Lucid escapes with a dreamcatcher, a
+  piece of the bridge itself. (66%)
+
+Chapter 12: The Night She Died
+------------------------------
+- The full memory returns: the government's secret, life on the run, Amaya's
+  sacrifice. The ring from the tin box. (70%)
+- The Craftsman confesses: he let the cabin burn, and he has been using her
+  voice. Grief and betrayal together: Katcher refuses the mantle. (72%)
+
+Chapter 13: The Bridge Breaks
+-----------------------------
+- Lucid uses the stolen dreamcatcher to seize the bridge. Nightmares pour into
+  the waking world. (75%)
+- The Craftsman falls holding the bridge shut. The story's only absolute low.
+  (78%)
+
+
+ACT III: ONE CONTINUOUS CLIMB
+=============================
+
+Chapter 14: The Broken Moon
+---------------------------
+- The Craftsman's spirit returns once to pass on the power, and Katcher accepts
+  it willingly. Then the spirit is gone for good. (82%)
+- Her voice, clear at last. The Craftsman is gone, so it can only be her, and
+  she was calling him toward this. (86%)
+- Into the broken moon with Titus and Hiro. (90%)
+
+Chapter 15: Katcher and Lucid
+-----------------------------
+- Titus spends the pendant's last power. (93%)
+- Katcher against Lucid: the story's only absolute high. (96%)
+- Trust: Katcher hands Lucid the bridge, keeping the power to step in if Lucid
+  ever betrays him again. (97%)
+
+Chapter 16: Wake Up
+-------------------
+- "Wake up": the voice speaks one last time, and he lets her go. (98%)
+- He rebuilds the cabin and lives apart by choice, as a sacrifice, so the power
+  rarely if ever touches reality. Titus stays with him. (100%)

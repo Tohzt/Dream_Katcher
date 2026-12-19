@@ -1,6 +1,6 @@
 # Decisions
 
-Settled on 2026-12-18 unless marked otherwise. These override older notes.
+Settled on 2026-12-18 unless marked otherwise. The refactor session settled more on 2026-12-19. These override older notes.
 
 ## Settled
 
@@ -15,6 +15,8 @@ Settled on 2026-12-18 unless marked otherwise. These override older notes.
 
 - **The government secret** (settled 2026-12-19). Before the collapse, information and technology were freely available, much as they are today. After the collapse everyone believed that technology was lost for good. The government hid that many satellites were still live and that it had recovered the ability to compute and broadcast. The world fell into post-apocalyptic chaos while the government kept back technology that could have helped. It claims to have a reason for the secrecy; the reason is not known yet. Katcher knows how many lives could have been saved if people could still communicate and make medicines the way they did before. This is what put him and his wife on the run.
 - **Colonel Ramirez is adopted** (2026-12-19). Sarah (Katcher's mother) and Lucid's mother die on the same high-risk mission, authorized by Colonel Ramirez, when the boys are three. Ramirez carries the guilt. This is the shared wound between Katcher and Lucid (beat at about 62%).
+- **The collapse was very, very long ago** (2026-12-19). The debris from the moon's collision has long since settled into a faint ring around the Earth. Nobody alive remembers the world before it; history books, the few that remain, describe it. Air travel and the old technology are gone (which is what makes the government's hidden satellites matter), so Chapter 2's plane to Cusco becomes an overland journey.
+- **The wife's working name is Amaya** (2026-12-19). The author may still change it.
 - **The Old Woman** at the village market (from the series) knew Elias and young Katcher from their market trips. That is why she recognizes him.
 
 ### Mysteries
@@ -36,6 +38,8 @@ Settled on 2026-12-18 unless marked otherwise. These override older notes.
 - **The novel is independent of the series.** The series has its own order and numbering. The novel can use what the series introduced (the Old Woman, the white dreamcatcher, the tin box) where it serves the book, but isn't bound to the series' order or details.
 - **Use the 15-chapter working list** in `Proposed_Outline.md`.
 - **Chapter 2 (building the cabin with Elias) is a flashback in Ashes**, when Katcher finds the cabin burned.
+- **Elias's death (old Chapter 3, "The City of Moon's Shadow") is its own chapter, right after The Man in the Woods** (2026-12-19). It opens on the Craftsman's "I know your past." Placed straight after Ashes, it would put two losses back to back with no rise between them. This makes the working list 16 chapters.
+- **The tin box** (2026-12-19) holds Elias's cabin sketch, with a note from him on the back, and Amaya's wedding ring. Opening it in the ashes sets off the Chapter 2 flashback. The ring waits, unexplained, until The Night She Died. A USB drive with the government's secrets is optional, for if that thread ever comes on stage. No stone.
 - **The Craftsman watched Elias but never met him.** That is how he knows Katcher's past.
 - **Titus is Hiro is revealed at the midpoint**: Katcher is killed, time rewinds, and he sees the pendant glow and Titus's fur turn white.
 - **The voice pays off in Act III**: in the dream realm Katcher hears her clearly, and she was calling him toward this.
@@ -48,16 +52,6 @@ Settled on 2026-12-18 unless marked otherwise. These override older notes.
 - **Superseded files** go into `2D/Story/Archive/`, not deleted.
 - **Commit after each finished step** of `Refactor_Plan.md`.
 
-## Awaiting the author's confirmation
-- **Where Elias's death (old Chapter 3) goes.** The author chose "its own chapter, in order" and asked Claude to say if that hurts the story pulse. Claude recommends making it **its own chapter placed right after The Man in the Woods**, opening on the Craftsman's "I know your past." Placed straight after Ashes, it would put two lows back to back (the cabin at −0.55, Elias at −0.7) with no rise between them. That would flatten both and tell backstory before anything asks for it. With this placement the list becomes 16 chapters.
-- **The tin box** (from the series). The author's ideas: a page from Elias's sketchbook with a note on the back, a photo of his wife and her wedding ring, a USB drive with government secrets, a small stone from the Craftsman. Claude recommends:
-  - **Elias's cabin sketch, with a note on the back:** opening the box in the ashes triggers the Chapter 2 flashback.
-  - **Her wedding ring:** it waits, unexplained, until The Night She Died (about 70%).
-  - **The USB drive:** optional. It suits the government-secret thread if that thread ever comes on stage; otherwise leave it out.
-  - **The stone:** leave it out, since the unburnable white dreamcatcher already fills the role of the Craftsman's object.
-- **The wife's name.** Placeholder: **Amaya**, until the author picks a name. It can't be Sarah (Katcher's mother).
-
 ## Open
-- **When and how the collapse happened.** `Notes/Location.txt` says Cusco was destroyed by moon fragments, Chapter 1 opens on history books about a moon broken in "a forgotten war," and old Chapter 3 is "The City of Moon's Shadow." But Chapter 2 has Elias and young Katcher flying to Cusco, so the world still had planes in Katcher's childhood. Is the broken moon the collapse, and did it happen within Katcher's lifetime?
 - **The reason** the government gives for keeping its secret.
 - **How the bridge works in detail** (what holding it shut means, what each stolen dreamcatcher does).

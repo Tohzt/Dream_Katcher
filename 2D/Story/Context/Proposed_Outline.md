@@ -33,7 +33,7 @@ Intensity runs from −1 (loss, grief) to +1 (tension, triumph). Position is the
 | 27 | Flashback: finding the four Kapoks, building the cabin with Elias | +0.2 | A | Old Chapter 2 |
 | 29 | Losing him twice; Titus pulls him back | −0.6 | A | |
 | 32 | A man in the woods; Katcher suspects him of the fire | +0.4 | A | |
-| 35 | "I know your past": flashback to Elias dying in Cusco | −0.7 | A | Old Chapter 3. The Craftsman watched Elias but never met him |
+| 35 | "I know your past": Elias dying in Cusco | −0.7 | A | Old Chapter 3, now its own chapter. The Craftsman watched Elias but never met him |
 | 38 | A hidden place, too close to the cabin to have missed | +0.3 | A | |
 | 41 | Time bends | +0.6 | A | |
 | 44 | The first mission: a tree for a bridge, a rusted lock, another dream state | +0.45 | A | |
@@ -70,15 +70,16 @@ Numbering will change while drafting. Use the titles to keep track.
 1. **The New Moons Rise**: the voice, lost time, the wrong path (old Chapters 1 and 4)
 2. **The Forsaken Village**: the empty village, the cellar, Hiro, Titus
 3. **The Heart of the Spores**: the rescue
-4. **Ashes**: the burned cabin, with the Chapter 2 flashback
-5. **The Man in the Woods**: the Craftsman, with the Chapter 3 flashback (awaiting confirmation: Claude recommends giving Chapter 3 its own chapter right after this one; see `Decisions.md`)
-6. **The First Mission**: time manipulation
-7. **The Stranger**: Lucid arrives
-8. **Hiro**: the midpoint reveal
-9. **Sabotage**: the fading Craftsman, the trap
-10. **Lucid Unmasked**
-11. **The Night She Died**: the memory and the confession
-12. **The Bridge Breaks**: the Craftsman falls
-13. **The Broken Moon**: the choice, her voice, the crossing
-14. **Katcher and Lucid**: the fight and the trust
-15. **Wake Up**: letting her go, rebuilding the cabin
+4. **Ashes**: the burned cabin, the tin box, with the Chapter 2 flashback
+5. **The Man in the Woods**: the Craftsman, ending on "I know your past"
+6. **The City of Moon's Shadow**: Elias dies in Cusco (old Chapter 3, its own chapter)
+7. **The First Mission**: the hidden place, time manipulation
+8. **The Stranger**: Lucid arrives
+9. **Hiro**: the midpoint reveal
+10. **Sabotage**: the fading Craftsman, the trap, the shared wound
+11. **Lucid Unmasked**
+12. **The Night She Died**: the memory and the confession
+13. **The Bridge Breaks**: the Craftsman falls
+14. **The Broken Moon**: the spirit passes on the power, her voice, the crossing
+15. **Katcher and Lucid**: the fight and the trust
+16. **Wake Up**: letting her go, rebuilding the cabin

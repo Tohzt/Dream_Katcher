@@ -17,13 +17,13 @@ Ask the author to confirm or change the **recommended** items in `Decisions.md` 
 ## 3. Apply the continuity fixes (done 2026-12-19)
 Work through `Continuity.md`: Elias, the cloud-forest wildlife, ages, the cabin history, and the character sheet additions. (Chapter 2's suspended cabin and mountain-pine opening are fixed in step 5, when it becomes the Ashes flashback.)
 
-## 4. Replace the outline
-Rewrite `2D/Story/Novel/Shorthand.txt` from `Proposed_Outline.md`, using the working chapter list. Keep the old outline as `Shorthand_old.txt` or in git history.
+## 4. Replace the outline (done 2026-12-19)
+Rewrite `2D/Story/Novel/Shorthand.txt` from `Proposed_Outline.md`, using the working chapter list (now 16 chapters). The old outline is kept as `Shorthand_old.txt`.
 
 ## 5. Restructure the drafted prose
 - **Chapter 1** stays the opening. Fold in the walk to the village (from the old Draft_00 "To the Market" opening) so the chapter ends on the wrong path.
 - **Chapter 2** ("Whispers of the Past") becomes flashback material inside the **Ashes** chapter, triggered by the burned cabin. Mostly a move: add framing in the present (Katcher in the ashes) and cut whatever only works as a standalone chapter.
-- **Chapter 3** (Elias dies in Cusco) is outline only. Write it as a flashback inside **The Man in the Woods**, triggered by the Craftsman.
+- **Chapter 3** (Elias dies in Cusco) is outline only. It becomes its own chapter, **The City of Moon's Shadow**, right after **The Man in the Woods**, opening on the Craftsman's line.
 
 ## 6. Draft new chapters in order
 Draft from the working chapter list, starting with **The Forsaken Village** and **The Heart of the Spores**, which the anime has already defined (see `Series_Status.md`).

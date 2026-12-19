@@ -22,7 +22,7 @@ Dream Katcher is a novel, later to be made into a game. It is also being adapted
 | `Trimz_Prompts/` | Every prompt sent to Trimz, labeled by episode and segment, plus the key-art and poster prompts |
 
 ## Folder layout (`2D/Story/`)
-- `Novel/Shorthand.txt`: the current 8-chapter outline (to be replaced by the reshaped outline)
+- `Novel/Shorthand.txt`: the 16-chapter outline, rewritten from `Proposed_Outline.md` (the old 8-chapter outline is `Novel/Shorthand_old.txt`)
 - `Novel/Chapter_01.txt`, `Novel/Chapter_02.txt`: drafted prose
 - `Novel/Draft_00.txt`: the oldest draft, with Chapter 1 and the opening of the village journey
 - `Characters/`: character sheets
