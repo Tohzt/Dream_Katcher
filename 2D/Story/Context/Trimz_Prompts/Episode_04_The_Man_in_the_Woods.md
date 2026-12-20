@@ -1,6 +1,6 @@
 # Episode 4: "The Man in the Woods" (series Chapter 5)
 
-Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: Segments 1–2 written; Segments 3–4 to come.
+Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: Segments 1–3 written; Segment 4 to come.
 Arc: standoff → things nobody should know → the tin box → "I know your past" (teases Chapter 6, The City of Moon's Shadow).
 
 Visuals move fully to the Peruvian cloud forest here: mist, Kapok trees, hanging moss, macaws.
@@ -53,4 +53,28 @@ Titus's pendant flickers once, a faint blue-violet glint that no one notices.
 
 AUDIO: Quiet dripping forest. A soft, nostalgic music-box melody under the memory flashes. A low, resonant hum rises as the threads drift and the two dreamcatchers connect, then fades to silence. The music holds a single unresolved note under the Craftsman's last line.
 MOOD: Uncanny, intimate, unsettling. A stranger knows things no one should, and the dreamcatcher seems to know him back. No text on screen.
+```
+
+## Segment 3 (30–45s): The tin box
+
+```
+Anime short, cinematic modern anime film style, painterly backgrounds. Duration: 15 seconds. Continuation of "Dream Katcher" Chapter 5: "The Man in the Woods."
+
+CHARACTERS (keep consistent):
+- Katcher, a rugged man in his early 30s with a thick wild beard, long untamed dark hair, a faint scar over his right eye, and worn practical survival clothing in earthy tones. Soot-stained and exhausted, a large travel pack on his back with a pure white dreamcatcher tied to it.
+- Titus, a large, loyal black dog with alert eyes and a small dreamcatcher pendant on his collar.
+- The Craftsman: a tall, ancient, hooded figure in a long weathered cloak of deep earthy tones. A long white beard spills out from the shadow of his hood, and his face is hidden except for faintly glowing eyes. He leans on a gnarled wooden staff wrapped in dreamcatcher threads, beads, and feathers.
+
+SHOT 1 (0–3s): The Craftsman's glowing eyes shift to the side pocket of Katcher's pack, where the corner of a small soot-blackened tin box pokes out.
+The Craftsman (quietly): "You haven't opened it."
+Katcher hesitates, then sheathes his knife and pulls the tin box out.
+
+SHOT 2 (3–7s): Katcher kneels on the mossy trail, Titus beside him. He pries the warped, scorched lid open with his thumbs. It creaks. Inside, perfectly protected from the fire, lies a folded, yellowed sheet of paper.
+
+SHOT 3 (7–11s): He unfolds it. It is a hand-drawn pencil sketch of a small cabin standing between four young Kapok trees, the same sketch his father drew for him as a boy. Close-up on Katcher's face: his eyes fill with tears. He turns the page over; faded handwriting covers the back, but we never see the words, only his eyes moving as he reads and his lips pressing tight.
+
+SHOT 4 (11–15s): As he lifts the sketch, something small slides in the bottom of the box: a glint of gold. Katcher's breath catches. He snaps his hand closed over it before we can see what it is, fist trembling against his chest. Titus whines softly and nudges his arm. Above them, the Craftsman watches in silence, his glowing eyes dimming with what looks like sorrow.
+
+AUDIO: The creak of the tin lid, the soft rustle of old paper. The nostalgic music-box melody from the memory flashes returns, slower and more fragile. It cuts to silence at the glint of gold, leaving only Katcher's unsteady breathing and Titus's soft whine.
+MOOD: Tender, aching, intimate, with a sudden sharp mystery at the end. No text on screen.
 ```
