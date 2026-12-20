@@ -59,6 +59,12 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
   - Nightmares and violet mist rise everywhere and walk to the village. Each one whispers to a villager in the shape that hurts most; nobody screams. One takes Amaya's shape. Katcher uses time to cross two days' walk before dawn, at a cost.
   - The Craftsman walks there, fully in the waking world for once, tells Katcher he was right to refuse, and holds the bridge shut through every dreamcatcher at once, spending himself into light. He won't hand the power over while dying ("Not because I am dying in front of you… Choose it"). At the end Katcher sees his eyes: brown, an old man's.
   - The robe falls empty; the staff cracks. The seam in the moon is pulled shut but won't hold long. The villagers remember nothing. Titus's pendant is dark, almost spent (setting up Chapter 15). No voice comes.
+- **Act III's opening, as drafted in Chapter 14** (2026-12-20, draft choices):
+  - Katcher chooses first, alone at the terraces, out loud, before anything appears. The spirit can come only after the choice ("the only rule that I have never broken").
+  - The spirit is grey-gold light shaped from the empty robe, hood down. He warns that it is lonely and gives Katcher the sight he lost: Katcher sees every thread, dreamer and dreamcatcher. Last words: "Do better than I did… Lean. Don't push." Then there is no thread to him anywhere.
+  - Amaya's voice: "Some of them" of the earlier calls were her, and "He borrowed my words." She was calling him to the bridge, not to the old man. She declines to be seen ("Not yet. Maybe not ever"). Katcher finally cries.
+  - Lucid is trapped in the heart of the moon. The bridge closed on him, and he holds his piece because letting go would take him with it.
+  - Katcher wears the Craftsman's robe and leaves the staff. He climbs a thread from the oldest dreamcatcher. On the way Titus turns white, and for a stretch Katcher sees both dogs at once. The pendant is guttering.
 
 ### Structure
 - **The novel is independent of the series.** The series has its own order and numbering. The novel can use what the series introduced (the Old Woman, the white dreamcatcher, the tin box) where it serves the book, but isn't bound to the series' order or details.
