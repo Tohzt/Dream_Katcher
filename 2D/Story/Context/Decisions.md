@@ -53,6 +53,7 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 - **The tin box** (2026-12-19) holds Elias's cabin sketch, with a note from him on the back, and Amaya's wedding ring. Opening it in the ashes sets off the Chapter 2 flashback. The ring waits, unexplained, until The Night She Died. A USB drive with the government's secrets is optional, for if that thread ever comes on stage. No stone.
 - **The Craftsman watched Elias but never met him.** That is how he knows Katcher's past.
 - **Titus is Hiro is revealed at the midpoint**: Katcher is killed, time rewinds, and he sees the pendant glow and Titus's fur turn white.
+  - **What kills him: nightmares leaking through the weakening bridge** (2026-12-20). Not Lucid, who fears killing Katcher would expose him. In Chapter 9 the nightmares wear the shapes of the men from the market hall; time-slowing doesn't touch them, and the white dreamcatcher drives them back.
 - **The voice pays off in Act III**: in the dream realm Katcher hears her clearly, and she was calling him toward this.
 - **Ending:** Katcher takes the Craftsman's power, then hands the bridge to Lucid. Katcher believes this power should rarely, if ever, touch reality, so he lives apart as a deliberate sacrifice to make sure it is never abused. He **rebuilds the cabin**. Titus stays with him.
   - Theme: Katcher starts the story isolated to *hide* from grief and ends isolated *by choice*, as a sacrifice. It's bittersweet, not a happy reunion.

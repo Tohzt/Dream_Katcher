@@ -28,7 +28,7 @@ Chapter 1 now ends on the wrong path. Chapter 2 became the flashback in `Novel/C
 - **Chapter 3** (Elias dies in Cusco) is outline only. It becomes its own chapter, **The City of Moon's Shadow**, right after **The Man in the Woods**, opening on the Craftsman's line.
 
 ## 6. Draft new chapters in order
-Progress: Chapters 2 (The Forsaken Village) and 3 (The Heart of the Spores) drafted 2026-12-19, so Act I is complete in prose (Chapters 1 to 4). Chapters 5 (The Man in the Woods) and 6 (The City of Moon's Shadow) drafted the same day. Chapters 7 (The First Mission) and 8 (The Stranger) drafted 2026-12-20. Next: Chapter 9, Hiro.
+Progress: Chapters 2 (The Forsaken Village) and 3 (The Heart of the Spores) drafted 2026-12-19, so Act I is complete in prose (Chapters 1 to 4). Chapters 5 (The Man in the Woods) and 6 (The City of Moon's Shadow) drafted the same day. Chapters 7 (The First Mission), 8 (The Stranger) and 9 (Hiro) drafted 2026-12-20, completing Act II's first half. Next: Chapter 10, Sabotage.
 
 Draft from the working chapter list, starting with **The Forsaken Village** and **The Heart of the Spores**, which the anime has already defined (see `Series_Status.md`).
 
