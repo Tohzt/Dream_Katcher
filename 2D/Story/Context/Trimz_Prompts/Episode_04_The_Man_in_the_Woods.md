@@ -1,6 +1,6 @@
 # Episode 4: "The Man in the Woods" (series Chapter 5)
 
-Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: Segment 1 written; Segments 2–4 to come.
+Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: Segments 1–2 written; Segments 3–4 to come.
 Arc: standoff → things nobody should know → the tin box → "I know your past" (teases Chapter 6, The City of Moon's Shadow).
 
 Visuals move fully to the Peruvian cloud forest here: mist, Kapok trees, hanging moss, macaws.
@@ -27,4 +27,30 @@ Katcher (barely a whisper): "...Titus?"
 
 AUDIO: Damp morning stillness, dripping leaves, distant cloud forest birds. A tense, low drone under Katcher's line. The thump of Titus's wagging tail breaks the tension. A sharp macaw cry, then a faint, mysterious chime as the dreamcatcher stirs.
 MOOD: Tense, suspicious, uncanny. Katcher's grief is turning into anger with nowhere to land. No text on screen.
+```
+
+## Segment 2 (15–30s): Things nobody should know
+
+```
+Anime short, cinematic modern anime film style, painterly backgrounds. Duration: 15 seconds. Continuation of "Dream Katcher" Chapter 5: "The Man in the Woods."
+
+CHARACTERS (keep consistent):
+- Katcher, a rugged man in his early 30s with a thick wild beard, long untamed dark hair, a faint scar over his right eye, and worn practical survival clothing in earthy tones. Soot-stained and exhausted, a large travel pack on his back with a pure white dreamcatcher tied to it.
+- Titus, a large, loyal black dog with alert eyes and a small dreamcatcher pendant on his collar.
+- The Craftsman: a tall, ancient, hooded figure in a long weathered cloak of deep earthy tones. A long white beard spills out from the shadow of his hood, and his face is hidden except for faintly glowing eyes. He leans on a gnarled wooden staff wrapped in dreamcatcher threads, beads, and feathers.
+
+SHOT 1 (0–4s): Same misty cloud forest trail. Titus sits calmly at the Craftsman's feet. The Craftsman finally speaks, his voice calm, deep and ancient, his gaze drifting past Katcher toward the smoke.
+The Craftsman: "Four Kapoks, standing in a square. You and your father built between them, one summer at a time."
+
+SHOT 2 (4–7s): Quick soft-focus memory flashes, warm and golden: small hands passing a plank up to an older man's hands, the four young trees, a half-built wall. Then back to Katcher, his face draining of color. The knife trembles.
+Katcher: "...How do you know that?"
+
+SHOT 3 (7–11s): The Craftsman lifts his staff slightly. The dreamcatcher threads and feathers wrapped around it begin to drift upward, as if underwater, all leaning toward Katcher. Behind Katcher, the pure white dreamcatcher on his pack lifts and glows soft blue-violet, its threads reaching back toward the staff. Faint shimmering strands of light briefly connect the two across the mist.
+
+SHOT 4 (11–15s): The light fades. Katcher spins to look at the dreamcatcher on his pack, then back at the Craftsman, slowly lowering the knife without realizing it. The Craftsman tilts his hooded head toward the dreamcatcher.
+The Craftsman: "Everything you owned burned. That didn't. Haven't you wondered why?"
+Titus's pendant flickers once, a faint blue-violet glint that no one notices.
+
+AUDIO: Quiet dripping forest. A soft, nostalgic music-box melody under the memory flashes. A low, resonant hum rises as the threads drift and the two dreamcatchers connect, then fades to silence. The music holds a single unresolved note under the Craftsman's last line.
+MOOD: Uncanny, intimate, unsettling. A stranger knows things no one should, and the dreamcatcher seems to know him back. No text on screen.
 ```

@@ -20,6 +20,16 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 - **The Old Woman** at the village market (from the series) knew Elias and young Katcher from their market trips. That is why she recognizes him. She does **not** know about the dream realm (2026-12-19); her worried look is her sensing he's in danger. Something more could be added later.
 - **Katcher did not cause the violet mushrooms** (2026-12-19), but he questions whether he did: they came up the night his dreams began, and he scatters seeds and spores through the forest every season. That doubt is why he turns down the village's home.
 
+### Elias's death and Cusco (settled 2026-12-19, for Chapter 6)
+- **The falling-out:** at about 20, after the cabin is finished, Katcher enlists against Elias's wishes. They part badly.
+- **Cusco** was hit by moon fragments long ago. The upper city stands on the old stone walls; the lower city lies in the crater, called the Shadow because the rim keeps it dark much of the day. Gangs run it.
+- **Elias came to Cusco to make peace** with Katcher, who was posted there, and was killed in the Shadow before he reached him. Katcher carries the guilt that his father died coming to him.
+- **How Elias died stays unknown.** Katcher wasn't there. He assumed the gang whose territory Elias was found in did it, and he killed them without giving anyone time to explain. Whether they were guilty is deliberately left open.
+- **The massacre:** Katcher deserted his mission and killed everyone in the gang's stronghold, including people who had never held a weapon. It is the darkest thing he has done. Time slowed for him during it, the first flicker of his power, and afterwards he buried his dreams for years.
+- **Amaya** was in his unit. She first knew him as a child at the village market during the cabin summers. She found him after the massacre and didn't leave him. Her face is never described; she is known by her voice.
+- **Colonel Ramirez** covered up the massacre and his desertion, to repay a debt to Sarah that he never explains. That kept Katcher in the army, where he and Amaya later found the government's secret.
+- **The Craftsman saw it.** His "I know what happened in Cusco" means the massacre, not only the death.
+
 ### Mysteries
 - **The violet mushrooms** grow where the dream realm leaks into the waking world. (They came from the anime and are now canon.)
 - **Episode 2's dream** showed Katcher the source of the spores, and Hiro pointed it out. In Episode 3 he goes back and destroys it.
