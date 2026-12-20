@@ -35,7 +35,7 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 - **Episode 2's dream** showed Katcher the source of the spores, and Hiro pointed it out. In Episode 3 he goes back and destroys it.
 - **The broken moon stays; the Mars tether is dropped.** This is backstory that won't appear directly in the book and is still being developed. Don't build plot on it.
 - **The Sapa Inca** is a loose influence on the Craftsman, not a direct lineage.
-- **The bridge is the dreamcatcher network itself,** which holds the two worlds apart (2026-12-19). Each dreamcatcher is part of it, which is why Lucid stealing one matters.
+- **The bridge is the dreamcatcher network itself,** which holds the two worlds apart (2026-12-19). Each dreamcatcher is part of it, which is why Lucid stealing one matters. In the Chapter 11 draft (2026-12-20) the one he steals is **the white dreamcatcher** from the ashes, which he tried to buy in Chapter 8; with it he can step aside from the moment the way the Craftsman does.
 - **The white dreamcatcher that survived the fire** is dream-touched and can't burn (2026-12-19).
 
 ### The Craftsman and the voice (confirmed 2026-12-19)
