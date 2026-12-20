@@ -23,7 +23,7 @@ Dream Katcher is a novel, later to be made into a game. It is also being adapted
 
 ## Folder layout (`2D/Story/`)
 - `Novel/Shorthand.txt`: the 16-chapter outline, rewritten from `Proposed_Outline.md` (the old 8-chapter outline is `Novel/Shorthand_old.txt`)
-- `Novel/Chapter_01.txt` to `Novel/Chapter_07.txt`: drafted prose. Act I is Chapters 1 to 4 (The New Moons Rise, The Forsaken Village, The Heart of the Spores, and Ashes, which holds the old Chapter 2 as a flashback); Chapter 5 is The Man in the Woods; Chapter 6, The City of Moon's Shadow, is Elias's death and the massacre; Chapter 7, The First Mission, is the hidden terraces, the first use of time, and the first true memory of the night she died. Files are numbered by the 16-chapter list.
+- `Novel/Chapter_01.txt` to `Novel/Chapter_08.txt`: drafted prose. Act I is Chapters 1 to 4 (The New Moons Rise, The Forsaken Village, The Heart of the Spores, and Ashes, which holds the old Chapter 2 as a flashback); Chapter 5 is The Man in the Woods; Chapter 6, The City of Moon's Shadow, is Elias's death and the massacre; Chapter 7, The First Mission, is the hidden terraces, the first use of time, and the first true memory of the night she died; Chapter 8, The Stranger, brings Lucid to the village. Files are numbered by the 16-chapter list.
 - `Novel/Draft_00.txt`: the oldest draft, with Chapter 1 and the opening of the village journey
 - `Characters/`: character sheets
 - `Notes/`: setting, Craftsman and dreamcatcher notes
