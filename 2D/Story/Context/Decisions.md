@@ -73,6 +73,13 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
   - Second pass: Katcher tells Lucid the truth and offers an open hand. Lucid lets go of the dreamcatcher himself and takes it ("I know. I had a cabin."). Together they hold the bridge, which is "woven," not stitched. This is the absolute high.
   - The handover: Lucid holds the bridge and lives among people. Katcher keeps the sight and the power, lives apart and watches: "somebody's going to see." They call each other "Brother."
   - Lucid's arm comes back thin and pale and doesn't fully close. Amaya's laugh closes the chapter; her last words are saved for Chapter 16.
+- **The ending, as drafted in Chapter 16** (2026-12-20, draft choices):
+  - He wakes on the terraces to "Wake up," the first words now said fondly, and the dreamcatchers are alive again.
+  - He makes his first dreamcatcher from willow and a thread of the robe and weaves the copper ring into its center: "I kept it." Her last words: stop holding it; she isn't in the rain anymore; be kind to the dog, finish the roof, go to the village, don't go blind alone. "Goodbye." He lets her go: the silence is "not empty, only quiet."
+  - His rule: the power is for the bridge and for watching, never for walls or roofs. He rebuilds the cabin by hand over about two years, and the Kapoks regrow at the ordinary pace of trees. He keeps his promise to go to the village monthly.
+  - Lucid sends chisels, a battered guitar and a note ("Practice. — L."). Katcher sees him at Elena Varga's grave and looks away.
+  - Katcher becomes a dreamcatcher maker: some for the old woman's stall, some for the terraces, the copper one over his bed. He reads Elias's note: "I did, Dad."
+  - The last scene mirrors Chapter 1: no voice, no blood, coffee drunk while it is still hot, Titus's pendant "only silver," the woven moon setting.
 
 ### Structure
 - **The novel is independent of the series.** The series has its own order and numbering. The novel can use what the series introduced (the Old Woman, the white dreamcatcher, the tin box) where it serves the book, but isn't bound to the series' order or details.

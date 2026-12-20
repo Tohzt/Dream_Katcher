@@ -27,8 +27,8 @@ Chapter 1 now ends on the wrong path. Chapter 2 became the flashback in `Novel/C
 - **Chapter 2** ("Whispers of the Past") becomes flashback material inside the **Ashes** chapter, triggered by the burned cabin. Mostly a move: add framing in the present (Katcher in the ashes) and cut whatever only works as a standalone chapter.
 - **Chapter 3** (Elias dies in Cusco) is outline only. It becomes its own chapter, **The City of Moon's Shadow**, right after **The Man in the Woods**, opening on the Craftsman's line.
 
-## 6. Draft new chapters in order
-Progress: Chapters 2 (The Forsaken Village) and 3 (The Heart of the Spores) drafted 2026-12-19, so Act I is complete in prose (Chapters 1 to 4). Chapters 5 (The Man in the Woods) and 6 (The City of Moon's Shadow) drafted the same day. Chapters 7 (The First Mission), 8 (The Stranger) and 9 (Hiro) drafted 2026-12-20, completing Act II's first half. Chapters 10 (Sabotage), 11 (Lucid Unmasked), 12 (The Night She Died) and 13 (The Bridge Breaks) drafted the same day, completing Act II. Chapters 14 (The Broken Moon) and 15 (Katcher and Lucid) drafted the same day. Next: Chapter 16, Wake Up, the last chapter.
+## 6. Draft new chapters in order (done 2026-12-20)
+Progress: Chapters 2 (The Forsaken Village) and 3 (The Heart of the Spores) drafted 2026-12-19, so Act I is complete in prose (Chapters 1 to 4). Chapters 5 (The Man in the Woods) and 6 (The City of Moon's Shadow) drafted the same day. Chapters 7 (The First Mission), 8 (The Stranger) and 9 (Hiro) drafted 2026-12-20, completing Act II's first half. Chapters 10 (Sabotage), 11 (Lucid Unmasked), 12 (The Night She Died) and 13 (The Bridge Breaks) drafted the same day, completing Act II. Chapters 14 (The Broken Moon), 15 (Katcher and Lucid) and 16 (Wake Up) drafted the same day. The first full draft is complete: 16 chapters, about 36,900 words. Next: the author's read-through, then a revision pass (continuity, the open questions in `Decisions.md`, and the early chapters' older prose).
 
 Draft from the working chapter list, starting with **The Forsaken Village** and **The Heart of the Spores**, which the anime has already defined (see `Series_Status.md`).
 
