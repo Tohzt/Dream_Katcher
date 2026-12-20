@@ -54,6 +54,11 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
   - The dark in the memory that Lucid saw is the Craftsman looking away: the one time he couldn't watch.
   - The Craftsman took her words from that night for the voice. He doesn't know whether every call was his ("Some nights … the words were already being said"), which keeps the ambiguity.
   - Katcher refuses the mantle ("Ask Lucid. He wants it.") and now wears the ring on a cord.
+- **The bridge breaking, as drafted in Chapter 13** (2026-12-20, draft choices):
+  - The heart of the bridge is inside the broken moon, where all the threads meet. Lucid uses the white dreamcatcher as a key, tries to hold every thread at once, can't, and the web tears. The crack in the moon widens.
+  - Nightmares and violet mist rise everywhere and walk to the village. Each one whispers to a villager in the shape that hurts most; nobody screams. One takes Amaya's shape. Katcher uses time to cross two days' walk before dawn, at a cost.
+  - The Craftsman walks there, fully in the waking world for once, tells Katcher he was right to refuse, and holds the bridge shut through every dreamcatcher at once, spending himself into light. He won't hand the power over while dying ("Not because I am dying in front of you… Choose it"). At the end Katcher sees his eyes: brown, an old man's.
+  - The robe falls empty; the staff cracks. The seam in the moon is pulled shut but won't hold long. The villagers remember nothing. Titus's pendant is dark, almost spent (setting up Chapter 15). No voice comes.
 
 ### Structure
 - **The novel is independent of the series.** The series has its own order and numbering. The novel can use what the series introduced (the Old Woman, the white dreamcatcher, the tin box) where it serves the book, but isn't bound to the series' order or details.
