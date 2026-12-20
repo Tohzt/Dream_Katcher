@@ -44,6 +44,16 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 - **The Craftsman falls** holding the bridge shut, just before Act III. This makes the voice in Act III unambiguous and turns his manipulation into a final sacrifice.
 - **His spirit returns once to pass on the power** (the author's addition). This is how Katcher takes the mantle willingly (about 82%). To keep the voice payoff clean, the spirit should come **before** her voice and be plainly gone afterwards: passing on the power is the last thing he can do, and he can no longer reach either world. Then the voice at about 86% can only be hers.
 - **The Craftsman's confession** (he let the cabin burn and used her voice) comes right after Katcher remembers the night his wife died. Grief plus betrayal is why Katcher refuses the mantle at first.
+- **The night she died, as drafted in Chapter 12** (2026-12-20, draft choices for the author to confirm):
+  - Katcher and Amaya found the secret on a guard posting at a "dead" relay station: a live screen and lists showing the medicines being held back during a river fever.
+  - They ran for two years, carrying hand-copied lists. He married her in the second spring; the ring is copper he hammered himself, worn on a cord around her neck.
+  - A small group in a barn in the hills was building a radio to broadcast the truth. Soldiers found them on a rainy night, with searchlights.
+  - A bullet that should have killed Katcher is undone by Hiro (time hitches back three steps), so it only tears his ribs; his head hits a stone (the cut above his right eye).
+  - Amaya hides him in a ditch, gives him the ring ("Hold that for me. I'll want it back"), and runs into the lights to draw the soldiers away. He buries her himself.
+  - A black dog is with him the next morning (a hint about Titus's origin, not a statement).
+  - The dark in the memory that Lucid saw is the Craftsman looking away: the one time he couldn't watch.
+  - The Craftsman took her words from that night for the voice. He doesn't know whether every call was his ("Some nights … the words were already being said"), which keeps the ambiguity.
+  - Katcher refuses the mantle ("Ask Lucid. He wants it.") and now wears the ring on a cord.
 
 ### Structure
 - **The novel is independent of the series.** The series has its own order and numbering. The novel can use what the series introduced (the Old Woman, the white dreamcatcher, the tin box) where it serves the book, but isn't bound to the series' order or details.
