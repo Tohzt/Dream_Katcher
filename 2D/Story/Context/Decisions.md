@@ -65,6 +65,14 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
   - Amaya's voice: "Some of them" of the earlier calls were her, and "He borrowed my words." She was calling him to the bridge, not to the old man. She declines to be seen ("Not yet. Maybe not ever"). Katcher finally cries.
   - Lucid is trapped in the heart of the moon. The bridge closed on him, and he holds his piece because letting go would take him with it.
   - Katcher wears the Craftsman's robe and leaves the staff. He climbs a thread from the oldest dreamcatcher. On the way Titus turns white, and for a stretch Katcher sees both dogs at once. The pendant is guttering.
+- **The climax, as drafted in Chapter 15** (2026-12-20, draft choices):
+  - The heart of the bridge is a chamber like a bell, with every thread meeting in a knot. Lucid is wound into it, holding on and refusing help out of pride ("It's mine… You don't get this too").
+  - Lucid throws Katcher's worst memories at him. Katcher walks through each without fighting, the opposite of the market hall.
+  - First pass: Katcher pulls the white dreamcatcher out of Lucid's hand, which is a push. The knot comes apart, Lucid falls, Katcher dives after him, and the moon breaks completely.
+  - Hiro spends the pendant's last power to rewind. The pendant cracks, and Titus is black for good but alive. Only Katcher remembers.
+  - Second pass: Katcher tells Lucid the truth and offers an open hand. Lucid lets go of the dreamcatcher himself and takes it ("I know. I had a cabin."). Together they hold the bridge, which is "woven," not stitched. This is the absolute high.
+  - The handover: Lucid holds the bridge and lives among people. Katcher keeps the sight and the power, lives apart and watches: "somebody's going to see." They call each other "Brother."
+  - Lucid's arm comes back thin and pale and doesn't fully close. Amaya's laugh closes the chapter; her last words are saved for Chapter 16.
 
 ### Structure
 - **The novel is independent of the series.** The series has its own order and numbering. The novel can use what the series introduced (the Old Woman, the white dreamcatcher, the tin box) where it serves the book, but isn't bound to the series' order or details.
