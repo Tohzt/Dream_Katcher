@@ -50,7 +50,7 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
   - A small group in a barn in the hills was building a radio to broadcast the truth. Soldiers found them on a rainy night, with searchlights.
   - A bullet that should have killed Katcher is undone by Hiro (time hitches back three steps), so it only tears his ribs; his head hits a stone (the cut above his right eye).
   - Amaya hides him in a ditch, gives him the ring ("Hold that for me. I'll want it back"), and runs into the lights to draw the soldiers away. He buries her himself.
-  - A black dog is with him the next morning (a hint about Titus's origin, not a statement).
+  - Titus is with him the next morning: "Titus had always been there." (Revised 2026-12-20: Titus has been with Katcher since childhood; Chapter 9's rescues go back to the condor fall.)
   - The dark in the memory that Lucid saw is the Craftsman looking away: the one time he couldn't watch.
   - The Craftsman took her words from that night for the voice. He doesn't know whether every call was his ("Some nights … the words were already being said"), which keeps the ambiguity.
   - Katcher refuses the mantle ("Ask Lucid. He wants it.") and now wears the ring on a cord.
@@ -88,6 +88,7 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 - **Elias's death (old Chapter 3, "The City of Moon's Shadow") is its own chapter, right after The Man in the Woods** (2026-12-19). It opens on the Craftsman's "I know your past." Placed straight after Ashes, it would put two losses back to back with no rise between them. This makes the working list 16 chapters.
 - **The tin box** (2026-12-19) holds Elias's cabin sketch, with a note from him on the back, and Amaya's wedding ring. Opening it in the ashes sets off the Chapter 2 flashback. The ring waits, unexplained, until The Night She Died. A USB drive with the government's secrets is optional, for if that thread ever comes on stage. No stone.
 - **The Craftsman watched Elias but never met him.** That is how he knows Katcher's past.
+- **Titus's origin stays a mystery** (2026-12-20). Katcher never learns it and the book never states it. The evidence points to the Craftsman having sent him to watch over the boy: he has always been there, Katcher can't remember a time before him or him as a puppy, he never greys, he is the same age as the Craftsman, Lucid calls Hiro "the old man's dog," and he knows the Craftsman on the trail. **Description:** no breed. "A big, rangy black dog of no breed anyone had ever been able to name, with a coat that drank the light and eyes far older than the rest of him" (Chapter 1). No grey on his muzzle, ever (Chapter 16).
 - **Titus is Hiro is revealed at the midpoint**: Katcher is killed, time rewinds, and he sees the pendant glow and Titus's fur turn white.
   - **What kills him: nightmares leaking through the weakening bridge** (2026-12-20). Not Lucid, who fears killing Katcher would expose him. In Chapter 9 the nightmares wear the shapes of the men from the market hall; time-slowing doesn't touch them, and the white dreamcatcher drives them back.
 - **The voice pays off in Act III**: in the dream realm Katcher hears her clearly, and she was calling him toward this.
