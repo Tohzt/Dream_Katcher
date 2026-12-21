@@ -6,12 +6,12 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 
 ### World and continuity
 - **Father's name: Elias.** The name "John" in `Characters/Father.txt` is wrong.
-- **The cabin:** Katcher started it with Elias as a child (as in Chapter 2) and finished or rebuilt it alone after Elias died.
+- **The cabin:** Katcher and Elias built it together over the summers, from when Katcher was six, and finished it the summer he turned 20 (Chapters 4 and 6). After Amaya died, Katcher came back and kept it up alone (Chapters 1 and 12), and after the fire he rebuilds it by hand (Chapter 16). (Updated 2026-12-20 to match the draft; earlier notes said he finished it alone.)
 - **Setting: the Peruvian cloud forest** (Manu National Park). Wildlife should fit: jaguars, spectacled bears, macaws, condors, and so on. No beavers, wolves or North American bears.
 - **Ages: Katcher and Lucid are both 33.** They were born at the same second.
 - **Canonical folder: `2D/Story/`.** The older `Story/` folder was merged in and archived on 2026-12-19 (`2D/Story/Archive/`).
 
-- **The cabin sits on the ground, not in the branches** (settled 2026-12-19, to match the rendered anime). Elias dreamed of four *young* Kapok trees in a square; he and Katcher built the cabin between them, and over the years the trees grew into its corners. This replaces the suspended cabin and "colossal" Kapoks in `Novel/Chapter_02.txt`.
+- **The cabin sits on the ground, not in the branches** (settled 2026-12-19, to match the rendered anime). Elias dreamed of four *young* Kapok trees in a square; he and Katcher built the cabin between them, and over the years the trees grew into its corners. This replaces the suspended cabin and "colossal" Kapoks in the old Chapter 2 draft (`Archive/Chapter_02_Whispers_of_the_Past_original.txt`).
 
 - **The government secret** (settled 2026-12-19). Before the collapse, information and technology were freely available, much as they are today. After the collapse everyone believed that technology was lost for good. The government hid that many satellites were still live and that it had recovered the ability to compute and broadcast. The world fell into post-apocalyptic chaos while the government kept back technology that could have helped. It claims to have a reason for the secrecy; the reason is not known yet. Katcher knows how many lives could have been saved if people could still communicate and make medicines the way they did before. This is what put him and his wife on the run.
 - **Colonel Ramirez is adopted** (2026-12-19). Sarah (Katcher's mother) and Lucid's mother die on the same high-risk mission, authorized by Colonel Ramirez, when the boys are three. Ramirez carries the guilt. This is the shared wound between Katcher and Lucid (beat at about 62%).
@@ -83,8 +83,8 @@ Settled on 2026-12-18 unless marked otherwise. The refactor session settled more
 
 ### Structure
 - **The novel is independent of the series.** The series has its own order and numbering. The novel can use what the series introduced (the Old Woman, the white dreamcatcher, the tin box) where it serves the book, but isn't bound to the series' order or details.
-- **Use the 15-chapter working list** in `Proposed_Outline.md`.
-- **Chapter 2 (building the cabin with Elias) is a flashback in Ashes**, when Katcher finds the cabin burned.
+- **Use the 16-chapter outline** in `Novel/Shorthand.txt`, built from the working list in `Proposed_Outline.md`.
+- **The old Chapter 2 (building the cabin with Elias) is a flashback in Ashes** (Chapter 4), when Katcher finds the cabin burned.
 - **Elias's death (old Chapter 3, "The City of Moon's Shadow") is its own chapter, right after The Man in the Woods** (2026-12-19). It opens on the Craftsman's "I know your past." Placed straight after Ashes, it would put two losses back to back with no rise between them. This makes the working list 16 chapters.
 - **The tin box** (2026-12-19) holds Elias's cabin sketch, with a note from him on the back, and Amaya's wedding ring. Opening it in the ashes sets off the Chapter 2 flashback. The ring waits, unexplained, until The Night She Died. A USB drive with the government's secrets is optional, for if that thread ever comes on stage. No stone.
 - **The Craftsman watched Elias but never met him.** That is how he knows Katcher's past.

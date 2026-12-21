@@ -35,7 +35,7 @@ Poster: originally titled "He Woke Up Bleeding From Dreams." Recommended renamin
 ## Continuity notes for the series
 - Episode 1 showed a **pine forest** with deer, beavers and an eagle. The story is now set in the Peruvian cloud forest. Shift future episodes to cloud-forest visuals: Kapok trees, mist, macaws, condors. Fix it quietly rather than calling attention to it.
 - The violet mushrooms and the white strand of fur are now canon.
-- Chapters 2 and 3 (Elias) were skipped. Chapter 2 now has its own episode between Episodes 1 and 2 (see below); Chapter 3 is still to come.
+- The two Elias chapters of the old outline were skipped. The first (building the cabin) now has its own episode between Episodes 1 and 2 (see below). The second, Elias's death, is novel Chapter 6 in the current numbering and is still to come in the series.
 
 ## Character descriptions for prompts
 Paste these exact descriptions into every segment so the characters stay consistent.
@@ -73,5 +73,6 @@ New prompt descriptions:
 - **Teen and young adult Katcher:** a lanky teenager, then a strong young man of about 20, with shaggy dark hair and light stubble, in work clothes in earthy tones. No scar.
 - **Sarah:** seen only in a framed photo: a young woman soldier with dark hair tied back, in fatigues, laughing.
 
-## Next: Chapter 3 episode
-Chapter 3 ("The City of Moon's Shadow", Elias dies in Cusco) is outline only. `Decisions.md` ties it to the Craftsman saying he knows Katcher's past. Confirm its placement with the author before writing, since Chapter 2 moved.
+## Next
+- **Series Chapter 5, "The Man in the Woods"** (covers novel Chapter 5): prompts in `Trimz_Prompts/Episode_04_The_Man_in_the_Woods.md`, Segments 1–3 written, Segment 4 to come. Not released.
+- **Elias's death** is novel Chapter 6, "The City of Moon's Shadow", drafted as prose (the whole novel's first draft was finished 2026-12-20). Series Chapter 5 sets it up with "I know your past." Confirm its placement in the series with the author before writing.

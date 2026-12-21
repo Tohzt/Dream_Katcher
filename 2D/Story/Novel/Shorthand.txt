@@ -1,8 +1,8 @@
 Dream Katcher: novel outline (16 chapters)
 ==========================================
 Rewritten 2026-12-19 from Context/Proposed_Outline.md. The previous 8-chapter
-outline is kept as Shorthand_old.txt. Context/Decisions.md overrides anything
-here. Percentages are each beat's place in the whole story.
+outline is kept as Shorthand_old.txt. Synced to the finished first draft on
+2026-12-20. Context/Decisions.md overrides anything here. Percentages are each beat's place in the whole story.
 
 
 ACT I: THE HIDDEN LIFE BREAKS OPEN
@@ -15,7 +15,8 @@ Chapter 1: The New Moons Rise
   only a spot of blood on the pillowcase remains. (2%)
 - Morning in the cloud forest: coffee on the wood stove, meditation at sunrise,
   the wildlife's strange familiarity, Titus at his side. (5%)
-- The cabin between the four Kapoks, started with Elias, finished alone.
+- The cabin between the four Kapoks, built with Elias over the summers of his
+  childhood, kept up alone since.
 - Lost time: the voice again, the coffee ice cold, the sun hasn't moved. He
   blames the mushrooms the old woman at the market sold him. (7%)
 - A month of dreams every night. Afraid he is losing his mind, he sets out for
@@ -109,8 +110,8 @@ Chapter 10: Sabotage
 
 Chapter 11: Lucid Unmasked
 --------------------------
-- Katcher catches Lucid inside his dream. Lucid escapes with a dreamcatcher, a
-  piece of the bridge itself. (66%)
+- Katcher catches Lucid inside his dream. Lucid escapes with the white
+  dreamcatcher, a piece of the bridge itself. (66%)
 
 Chapter 12: The Night She Died
 ------------------------------
@@ -121,8 +122,9 @@ Chapter 12: The Night She Died
 
 Chapter 13: The Bridge Breaks
 -----------------------------
-- Lucid uses the stolen dreamcatcher to seize the bridge. Nightmares pour into
-  the waking world. (75%)
+- Lucid uses the white dreamcatcher to seize the bridge in the heart of the
+  moon, can't hold every thread, and the web tears. Nightmares pour into the
+  waking world. (75%)
 - The Craftsman falls holding the bridge shut. The story's only absolute low.
   (78%)
 
@@ -132,16 +134,22 @@ ACT III: ONE CONTINUOUS CLIMB
 
 Chapter 14: The Broken Moon
 ---------------------------
-- The Craftsman's spirit returns once to pass on the power, and Katcher accepts
-  it willingly. Then the spirit is gone for good. (82%)
+- Alone at the terraces, Katcher chooses the mantle out loud. Only then does
+  the Craftsman's spirit return, once, to pass on the power and the sight. Then
+  the spirit is gone for good. (82%)
 - Her voice, clear at last. The Craftsman is gone, so it can only be her, and
   she was calling him toward this. (86%)
 - Into the broken moon with Titus and Hiro. (90%)
 
 Chapter 15: Katcher and Lucid
 -----------------------------
-- Titus spends the pendant's last power. (93%)
-- Katcher against Lucid: the story's only absolute high. (96%)
+- Lucid throws Katcher's worst memories at him; Katcher walks through each
+  without fighting. (92%)
+- Katcher pulls the white dreamcatcher out of Lucid's hand: the knot comes
+  apart and the moon breaks. Titus spends the pendant's last power to rewind,
+  and stays black for good. Only Katcher remembers. (93%)
+- Katcher offers an open hand instead. Lucid lets go himself, and together they
+  weave the bridge whole: the story's only absolute high. (96%)
 - Trust: Katcher hands Lucid the bridge, keeping the power to step in if Lucid
   ever betrays him again. (97%)
 
