@@ -33,7 +33,7 @@ Poster: originally titled "He Woke Up Bleeding From Dreams." Recommended renamin
 4. Titus drags him out. Villagers can be seen lying in a deeper chamber. "They're alive..." The pendant flickers, and a single white strand shows in Titus's black fur.
 
 ## Continuity notes for the series
-- Episode 1 showed a **pine forest** with deer, beavers and an eagle. The story is now set in the Peruvian cloud forest. Shift future episodes to cloud-forest visuals: Kapok trees, mist, macaws, condors. Fix it quietly rather than calling attention to it.
+- Episode 1 showed a **pine forest** with deer, beavers and an eagle. The story is now set in the Peruvian cloud forest. Shift future episodes to cloud-forest visuals: Kapok trees, mist, macaws, condors. Fix it quietly rather than calling attention to it. (2026-12-20: the released scenes stay as they are for now; the author may regenerate some later if credits allow.)
 - The violet mushrooms and the white strand of fur are now canon.
 - The two Elias chapters of the old outline were skipped. The first (building the cabin) now has its own episode between Episodes 1 and 2 (see below). The second, Elias's death, is novel Chapter 6 in the current numbering and is still to come in the series.
 
@@ -52,7 +52,7 @@ Released by 2026-12-19. It replaced the earlier "Heart of the Spores" plan and r
 1. The rescue: a wet cloth over his face, Katcher goes back into the cellar and burns out the violet mushrooms with his torch (on screen it is the whole growth, not a single "heart"). He carries the villagers out; the old woman from the mushroom stall is last.
 2. Gratitude: the villagers wake, birdsong returns. The Old Woman: "It's you... the boy from the woods." A villager: "Stay. You'll always have a home here." Katcher's first smile; he heads home. The Old Woman watches him go with a knowing, worried look.
 3. The cabin in ashes: the four living trees are charred. He screams, and Titus leans into him as night falls. (The proposed Chapter 2 flashback in the ashes was NOT included.)
-4. Dawn salvage: one dreamcatcher survived untouched and shimmers blue-violet; he ties it to his pack. Titus wags his tail at a hooded figure on the trail. The Craftsman: "Hello, Katcher. I've been waiting a long time for you."
+4. Dawn salvage: one dreamcatcher survived untouched and shimmers blue-violet; he ties it to his pack. (2026-12-20: in the novel it stays pure white, since violet is the colour of the corruption. The episode's glow is treated as a screen choice.) Titus wags his tail at a hooded figure on the trail. The Craftsman: "Hello, Katcher. I've been waiting a long time for you."
 
 New canon from Episode 3: the Old Woman (small, kind, silver braid, shawl; runs the mushroom stall), the untouched dreamcatcher, the Craftsman's look, and Titus recognizing the Craftsman.
 

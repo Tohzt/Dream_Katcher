@@ -1,6 +1,6 @@
 # Episode 4: "The Man in the Woods" (series Chapter 5)
 
-Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: Segments 1–3 written; Segment 4 to come.
+Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: Segments 1–3 written; Segment 4 to come. Segment 3 revised 2026-12-20 to match the novel: the tin box was opened in the ashes the night before, and the ring is copper.
 Arc: standoff → things nobody should know → the tin box → "I know your past" (teases Chapter 6, The City of Moon's Shadow).
 
 Visuals move fully to the Peruvian cloud forest here: mist, Kapok trees, hanging moss, macaws.
@@ -65,16 +65,18 @@ CHARACTERS (keep consistent):
 - Titus, a large, loyal black dog with alert eyes and a small dreamcatcher pendant on his collar.
 - The Craftsman: a tall, ancient, hooded figure in a long weathered cloak of deep earthy tones. A long white beard spills out from the shadow of his hood, and his face is hidden except for faintly glowing eyes. He leans on a gnarled wooden staff wrapped in dreamcatcher threads, beads, and feathers.
 
-SHOT 1 (0–3s): The Craftsman's glowing eyes shift to the side pocket of Katcher's pack, where the corner of a small soot-blackened tin box pokes out.
-The Craftsman (quietly): "You haven't opened it."
-Katcher hesitates, then sheathes his knife and pulls the tin box out.
+SHOT 1 (0–3s): The Craftsman's glowing eyes drop to Katcher's chest, where the corner of a folded, soot-stained paper shows inside his shirt.
+The Craftsman (quietly): "You read it last night. In the ashes. For the first time in years."
+Katcher's hand goes to his shirt, as if to protect it.
 
-SHOT 2 (3–7s): Katcher kneels on the mossy trail, Titus beside him. He pries the warped, scorched lid open with his thumbs. It creaks. Inside, perfectly protected from the fire, lies a folded, yellowed sheet of paper.
+SHOT 2 (3–7s): Katcher slowly draws the folded paper out and opens it, soft as cloth from handling: a pencil sketch of a small cabin standing between four young Kapok trees, his father's drawing. Titus sits close against his leg.
 
-SHOT 3 (7–11s): He unfolds it. It is a hand-drawn pencil sketch of a small cabin standing between four young Kapok trees, the same sketch his father drew for him as a boy. Close-up on Katcher's face: his eyes fill with tears. He turns the page over; faded handwriting covers the back, but we never see the words, only his eyes moving as he reads and his lips pressing tight.
+SHOT 3 (7–11s): The Craftsman speaks the words on the back before Katcher can turn it over, gently, as if reciting something he loves.
+The Craftsman: "Some dreams you have to build. If it ever falls, build it again."
+Close-up on Katcher: he turns the page over, and his eyes move along the faded handwriting, matching every word. His face drains. No one else has ever seen this note.
 
-SHOT 4 (11–15s): As he lifts the sketch, something small slides in the bottom of the box: a glint of gold. Katcher's breath catches. He snaps his hand closed over it before we can see what it is, fist trembling against his chest. Titus whines softly and nudges his arm. Above them, the Craftsman watches in silence, his glowing eyes dimming with what looks like sorrow.
+SHOT 4 (11–15s): Katcher's other hand goes to the blackened, warped tin box tied to his pack. The lid is ajar: inside, a small bundle wrapped in a scrap of cloth, and through a gap in the cloth, the dull glint of a plain, slightly lopsided copper ring. Katcher presses the lid shut without looking at it, his fist trembling on the tin. Titus whines softly and nudges his arm. Above them, the Craftsman watches in silence, his glowing eyes dimming with what looks like sorrow.
 
-AUDIO: The creak of the tin lid, the soft rustle of old paper. The nostalgic music-box melody from the memory flashes returns, slower and more fragile. It cuts to silence at the glint of gold, leaving only Katcher's unsteady breathing and Titus's soft whine.
+AUDIO: The soft rustle of old paper. The nostalgic music-box melody from the memory flashes returns, slower and more fragile, under the Craftsman's recitation. It cuts to silence at the copper glint, leaving only the click of the tin lid, Katcher's unsteady breathing and Titus's soft whine.
 MOOD: Tender, aching, intimate, with a sudden sharp mystery at the end. No text on screen.
 ```
