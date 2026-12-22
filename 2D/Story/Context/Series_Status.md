@@ -74,5 +74,5 @@ New prompt descriptions:
 - **Sarah:** seen only in a framed photo: a young woman soldier with dark hair tied back, in fatigues, laughing.
 
 ## Next
-- **Series Chapter 5, "The Man in the Woods"** (covers novel Chapter 5): prompts in `Trimz_Prompts/Episode_04_The_Man_in_the_Woods.md`, Segments 1–3 written, Segment 4 to come. Not released.
+- **Series Chapter 5, "The Man in the Woods"** (covers novel Chapter 5): prompts in `Trimz_Prompts/Episode_04_The_Man_in_the_Woods.md`, all four segments written (Segment 4, added 2026-12-21, ends on "I know what happened in Cusco" with a flash of the crater city). Segments 1–2 released by 2026-12-21; Segments 3–4 next.
 - **Elias's death** is novel Chapter 6, "The City of Moon's Shadow", drafted as prose (the whole novel's first draft was finished 2026-12-20). Series Chapter 5 sets it up with "I know your past." Confirm its placement in the series with the author before writing.

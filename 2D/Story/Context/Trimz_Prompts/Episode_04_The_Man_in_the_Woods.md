@@ -1,6 +1,6 @@
 # Episode 4: "The Man in the Woods" (series Chapter 5)
 
-Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: Segments 1–3 written; Segment 4 to come. Segment 3 revised 2026-12-20 to match the novel: the tin box was opened in the ashes the night before, and the ring is copper.
+Covers novel Chapter 5. Picks up straight from the Craftsman's line at the end of Ashes. Status: all four segments written (Segment 4 added 2026-12-21). Segments 1–2 released by 2026-12-21. Segment 3 revised 2026-12-20 to match the novel: the tin box was opened in the ashes the night before, and the ring is copper.
 Arc: standoff → things nobody should know → the tin box → "I know your past" (teases Chapter 6, The City of Moon's Shadow).
 
 Visuals move fully to the Peruvian cloud forest here: mist, Kapok trees, hanging moss, macaws.
@@ -80,3 +80,30 @@ SHOT 4 (11–15s): Katcher's other hand goes to the blackened, warped tin box ti
 AUDIO: The soft rustle of old paper. The nostalgic music-box melody from the memory flashes returns, slower and more fragile, under the Craftsman's recitation. It cuts to silence at the copper glint, leaving only the click of the tin lid, Katcher's unsteady breathing and Titus's soft whine.
 MOOD: Tender, aching, intimate, with a sudden sharp mystery at the end. No text on screen.
 ```
+
+## Segment 4 (45–60s): "I know your past"
+
+```
+Anime short, cinematic modern anime film style, painterly backgrounds. Duration: 15 seconds. Continuation of "Dream Katcher" Chapter 5: "The Man in the Woods."
+
+CHARACTERS (keep consistent):
+- Katcher, a rugged man in his early 30s with a thick wild beard, long untamed dark hair, a faint scar over his right eye, and worn practical survival clothing in earthy tones. Soot-stained and exhausted, a large travel pack on his back with a pure white dreamcatcher tied to it.
+- Titus, a large, loyal black dog with alert eyes and a small dreamcatcher pendant on his collar.
+- The Craftsman: a tall, ancient, hooded figure in a long weathered cloak of deep earthy tones. A long white beard spills out from the shadow of his hood, and his face is hidden except for faintly glowing eyes. He leans on a gnarled wooden staff wrapped in dreamcatcher threads, beads, and feathers.
+
+SHOT 1 (0–4s): Same misty cloud forest trail. Katcher holds his father's sketch against his chest. His voice is barely a whisper, almost a child's.
+Katcher: "Who are you? ...You knew my father?"
+
+SHOT 2 (4–8s): The Craftsman leans heavily on his staff and for a moment looks impossibly old. When Katcher shifts his weight, the glow under the hood settles on him a heartbeat late.
+The Craftsman: "I never spoke to him. But I watched over him for a very long time. The way I've watched over you."
+
+SHOT 3 (8–11s): Mist drifts between them. Far off, a macaw screams and the forest swallows the sound. Total stillness. The Craftsman's voice drops, heavy and certain.
+The Craftsman: "I know your past. All of it. I know what happened in Cusco."
+
+SHOT 4 (11–15s): A single sharp flash, cold and desaturated: a ruined city sunk into a vast crater at night, its streets drowned in shadow, ancient fitted stone walls along the rim above, and a cracked moon with a faint ring of debris hanging in the sky. A lone young soldier's silhouette stands at the crater's edge, face unseen. Smash back to Katcher: eyes wide, the color gone from his face, the sketch crumpling in his fist. Titus presses against his leg and looks up at him. Hard cut to black.
+
+AUDIO: Dripping leaves and a quiet forest under Katcher's whisper. The Craftsman's voice low and dry, like wind through old leaves. A distant macaw cry, then all forest sound drains away under "Cusco." A deep, distorted boom and a rush of cold wind on the flash, then a single heartbeat and silence on the cut to black.
+MOOD: Hushed, ominous, devastating. A door Katcher sealed eleven years ago has just been kicked open. No text on screen.
+```
+
+Notes: Shot 2's late glow is the first hint that the Craftsman is blind (as in the novel). Shot 4 shows only the city and a silhouette: Elias's death and the massacre belong to the next chapter (novel Ch 6, "The City of Moon's Shadow"; see `Decisions.md`).
