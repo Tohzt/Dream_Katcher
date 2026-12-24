@@ -28,7 +28,7 @@ func anim_updateFrame() -> void:
 
 func update_spriteDirection(dir) -> void:
 	if Render.renderIso:
-		dir = dir.rotated(deg2rad(45))
-	anim_dir = int(180 + rad2deg(dir.angle()))
+		dir = dir.rotated(deg_to_rad(45))
+	anim_dir = int(180 + rad_to_deg(dir.angle()))
 	
 

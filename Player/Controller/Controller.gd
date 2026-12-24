@@ -9,7 +9,7 @@ enum States {
 	ABILITY,
 	ATTACK,
 }
-onready var current = [
+@onready var current = [
 	$Animation,
 	$Idle,
 	$Walk,
@@ -19,7 +19,7 @@ onready var current = [
 	$Attack,
 ]
 
-onready var Master: Node2D = get_parent()
+@onready var Master: Node2D = get_parent()
 var State: player_state
 var Animation: base_animation
 var input_direction: Vector2 = Vector2(0,0)
@@ -49,8 +49,8 @@ func _input(_event):
 	input_direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down").normalized()
 	input_target_direction = Input.get_vector("ui_aim_left", "ui_aim_right", "ui_aim_up", "ui_aim_down").normalized()
 	if Render.renderIso:
-		input_direction = input_direction.rotated(deg2rad(-45))
-		input_target_direction = input_target_direction.rotated(deg2rad(-45))
+		input_direction = input_direction.rotated(deg_to_rad(-45))
+		input_target_direction = input_target_direction.rotated(deg_to_rad(-45))
 	
 	if Input.is_action_pressed("ui_select"):
 		pass#change_state(States.HURT)
@@ -61,8 +61,3 @@ func _input(_event):
 	if Input.is_action_just_pressed("ui_attack_r2"):
 		Master.anim_play = false
 		change_state(States.ATTACK)
-
-
-
-
-

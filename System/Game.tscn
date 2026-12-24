@@ -3,7 +3,7 @@
 [ext_resource path="res://Menu/Menu.gd" type="Script" id=1]
 [ext_resource path="res://System/System.gd" type="Script" id=2]
 [ext_resource path="res://Menu/Menu.tscn" type="PackedScene" id=3]
-[ext_resource path="res://Menu/src/Background.jpg" type="Texture" id=4]
+[ext_resource path="res://Menu/src/Background.jpg" type="Texture2D" id=4]
 [ext_resource path="res://System/Camera.gd" type="Script" id=5]
 [ext_resource path="res://Player/HUD.tscn" type="PackedScene" id=6]
 
@@ -11,7 +11,7 @@
 position = Vector2( -1, 1 )
 script = ExtResource( 2 )
 
-[node name="YSort" type="YSort" parent="."]
+[node name="Node2D" type="Node2D" parent="."]
 sort_enabled = false
 
 [node name="Camera2D" type="Camera2D" parent="."]
@@ -20,10 +20,10 @@ current = true
 script = ExtResource( 5 )
 
 [node name="TextureRect" type="TextureRect" parent="Camera2D"]
-margin_left = -480.0
-margin_top = -270.0
-margin_right = 480.0
-margin_bottom = 270.0
+offset_left = -480.0
+offset_top = -270.0
+offset_right = 480.0
+offset_bottom = 270.0
 texture = ExtResource( 4 )
 
 [node name="Menu" parent="." instance=ExtResource( 3 )]

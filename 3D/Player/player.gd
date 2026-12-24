@@ -24,7 +24,7 @@ func _ready():
 
 func _input(_event):
 	input_move = Input.get_vector("LS_LEFT", "LS_RIGHT", "LS_DOWN", "LS_UP").normalized()
-	input_move = input_move.rotated(Global.Camera.rotation.y)
+	input_move = input_move.rotated(Global.Camera3D.rotation.y)
 	input_look = Input.get_vector("RS_LEFT", "RS_RIGHT", "RS_DOWN", "RS_UP").normalized()
 
 	## Jump Input

@@ -50,20 +50,20 @@ albedo_color = Color(0.0745098, 0.443137, 0.137255, 1)
 
 [node name="Player" parent="." groups=["Player"] instance=ExtResource("2_hs8eo")]
 
-[node name="Camera" type="Node3D" parent="." groups=["Camera"]]
+[node name="Camera3D" type="Node3D" parent="." groups=["Camera3D"]]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
 script = ExtResource("2_mo3mg")
 def_dist = 4.0
 def_height = 3.0
 def_angle = -30.0
 
-[node name="SpringArm3D" type="SpringArm3D" parent="Camera"]
+[node name="SpringArm3D" type="SpringArm3D" parent="Camera3D"]
 transform = Transform3D(1, 0, 0, 0, 0.866026, 0.5, 0, -0.5, 0.866026, 0, 3, 4)
 collision_mask = 2
 spring_length = 3.0
 margin = 0.2
 
-[node name="Camera3D" type="Camera3D" parent="Camera/SpringArm3D"]
+[node name="Camera3D" type="Camera3D" parent="Camera3D/SpringArm3D"]
 transform = Transform3D(1, 0, 0, 0, 1, -2.98023e-08, 0, 2.98023e-08, 1, 0, -5.96046e-07, 4.13288)
 current = true
 fov = 25.4

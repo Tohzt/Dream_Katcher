@@ -1,7 +1,7 @@
 [gd_scene load_steps=126 format=2]
 
 [ext_resource path="res://Player/Player.gd" type="Script" id=1]
-[ext_resource path="res://Player/src/Archer-Green.png" type="Texture" id=3]
+[ext_resource path="res://Player/src/Archer-Green.png" type="Texture2D" id=3]
 [ext_resource path="res://Player/Controller/Controller.tscn" type="PackedScene" id=4]
 
 [sub_resource type="AtlasTexture" id=83]
@@ -529,7 +529,7 @@ height = 6.0
 [node name="Player" type="Node2D"]
 script = ExtResource( 1 )
 
-[node name="AnimatedSprite" type="AnimatedSprite" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2( -1, 0 )
 scale = Vector2( 2, 2 )
 frames = SubResource( 18 )

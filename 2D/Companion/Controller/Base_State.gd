@@ -4,7 +4,7 @@ extends base_state
 var is_following = false
 
 func init(_master, States, _current, _new_state):
-	.init(_master, States, _current, _new_state)
+	super.init(_master, States, _current, _new_state)
 	match _new_state:
 		States.IDLE: 
 			master.anim_sprite.animation = "Idle"

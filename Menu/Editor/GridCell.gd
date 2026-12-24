@@ -1,10 +1,10 @@
 extends Button
 
-onready var value: float = 0.0
+@onready var value: float = 0.0
 
 var isSelected = false
-onready var Sprite = get_node("Sprite")
-onready var Selected = get_node("Selected")
+@onready var Sprite2D = get_node("Sprite2D")
+@onready var Selected = get_node("Selected")
 
 func _on_toggle_selected(toggle = !isSelected):
 	isSelected = toggle
@@ -12,7 +12,7 @@ func _on_toggle_selected(toggle = !isSelected):
 
 func update_sprite(new_value: float = 0.0):
 	value = new_value
-	Sprite.frame = int(value)
+	Sprite2D.frame = int(value)
 
 func _draw():
 	var _s = 28

@@ -24,7 +24,7 @@ func process(move, look):
 		anim_updateFrame()
 
 func update_spriteDirection(dir) -> void:
-	.update_spriteDirection(dir)
+	super.update_spriteDirection(dir)
 	anim_point = (anim_dir + 30) / 45
 	
 	match (anim_point % 8):

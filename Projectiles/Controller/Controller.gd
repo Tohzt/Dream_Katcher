@@ -8,7 +8,7 @@ enum States {
 	BREAK,
 	#HURT,
 }
-onready var current = [
+@onready var current = [
 	$Animation,
 	$Knock,
 	$Fly,
@@ -17,7 +17,7 @@ onready var current = [
 	#$Hurt,
 ]
 
-onready var Master: Node2D = get_parent()
+@onready var Master: Node2D = get_parent()
 var State: projectile_state
 var Animation: base_animation
 

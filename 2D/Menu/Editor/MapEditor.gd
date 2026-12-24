@@ -1,7 +1,7 @@
 extends Node2D
 
-onready var grid_container = get_node("GridCenter")
-onready var grid = grid_container.get_node("GridContainer")
+@onready var grid_container = get_node("GridCenter")
+@onready var grid = grid_container.get_node("GridContainer")
 var btn_cell: Button
 var width: int
 var height: int
@@ -16,7 +16,7 @@ func _on_Build_Grid():
 	grid.columns = width
 	clear_grid()
 	for i in width * height:
-		btn_cell = load("res://Menu/Editor/GridCell.tscn").instance()
+		btn_cell = load("res://Menu/Editor/GridCell.tscn").instantiate()
 		grid.add_child(btn_cell)
 	
 func _on_Edit_Current():
@@ -27,7 +27,7 @@ func _on_Edit_Current():
 	var index = 0
 	var _value = []
 	for cell in Global.Tilemap:
-		btn_cell = load("res://Menu/Editor/GridCell.tscn").instance()
+		btn_cell = load("res://Menu/Editor/GridCell.tscn").instantiate()
 		grid.add_child(btn_cell)
 		_value.append(Global.Tilemap[index])
 		index+=1
@@ -53,7 +53,7 @@ func _on_Clear():
 func _on_Set_Type():
 	for cell in grid.get_children():
 		if cell.isSelected:
-			cell.update_sprite( (int(cell.value) + 1) % cell.get_node("Sprite").hframes )
+			cell.update_sprite( (int(cell.value) + 1) % cell.get_node("Sprite2D").hframes )
 
 func _on_Add_Height():
 	for cell in grid.get_children():
@@ -88,7 +88,7 @@ func _on_Template_1():
 	var _height = []
 	for xx in width:
 		for yy in height:
-			btn_cell = load("res://Menu/Editor/GridCell.tscn").instance()
+			btn_cell = load("res://Menu/Editor/GridCell.tscn").instantiate()
 			grid.add_child(btn_cell)
 			_type.append(1)
 			if xx > 1 && xx < 4 && yy > 1 && yy < 4:
@@ -113,7 +113,7 @@ func _on_Template_2():
 	var _height = []
 	for xx in width:
 		for yy in height:
-			btn_cell = load("res://Menu/Editor/GridCell.tscn").instance()
+			btn_cell = load("res://Menu/Editor/GridCell.tscn").instantiate()
 			grid.add_child(btn_cell)
 			_type.append(1)
 			if xx == 0 || xx == 5 && yy == 0 || yy == 5:

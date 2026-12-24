@@ -4,7 +4,7 @@ const GRAVITY = -2
 const TERMINAL = -100
 #const FALL_ACC = 2.5
 
-@onready var Camera = get_tree().get_nodes_in_group("Camera")[0]
+@onready var Camera3D = get_tree().get_nodes_in_group("Camera3D")[0]
 var Camera_Direction = Vector2.ZERO
 
 

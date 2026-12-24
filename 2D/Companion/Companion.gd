@@ -1,6 +1,6 @@
 extends Node2D
 
-onready var anim_sprite: AnimatedSprite = get_node("AnimatedSprite")
+@onready var anim_sprite: AnimatedSprite2D = get_node("AnimatedSprite2D")
 var State: Node
 var anim_loop: bool
 var anim_len: int

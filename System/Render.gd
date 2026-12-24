@@ -23,7 +23,7 @@ func isometric():
 	var x_index = 0
 	var y_index = 0
 	for tile in Global.Tilemap:
-		var ground = environment.instance()
+		var ground = environment.instantiate()
 		var elevation = Global.Tilemap[index] - floor(Global.Tilemap[index])
 		ground.position = get_iso(Vector2(x_index, y_index)*Global.Cell)
 		ground.z_index = get_z_index(x_index, y_index, ground.position.y)
@@ -44,7 +44,7 @@ func orthographic():
 	var x_index = 0
 	var y_index = 0
 	for tile in Global.Tilemap:
-		var ground = environment.instance()
+		var ground = environment.instantiate()
 		ground.position = Vector2(x_index, y_index)*Global.Cell
 		ground.z_index = 1
 		ground.get_node("Orthographic").set_frame(tile)
@@ -60,17 +60,17 @@ func orthographic():
 
 func render():
 	tiles = []
-	for n in Global.Root.get_node("YSort").get_children(): 
+	for n in Global.Root.get_node("Node2D").get_children(): 
 		if n.name != "Player" && n.name != "Dog":
-			Global.Root.get_node("YSort").remove_child(n) 
+			Global.Root.get_node("Node2D").remove_child(n) 
 	if renderIso:
 		Global.Player.position = Global.Player.pos_iso
 		for graphic in isometric():
-			Global.Root.get_node("YSort").add_child(graphic)
+			Global.Root.get_node("Node2D").add_child(graphic)
 	else:
 		Global.Player.position = Global.Player.pos_ortho
 		for graphic in orthographic():
-			Global.Root.get_node("YSort").add_child(graphic)
+			Global.Root.get_node("Node2D").add_child(graphic)
 
 
 

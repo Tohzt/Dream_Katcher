@@ -36,7 +36,7 @@ func init(_master, _states, _current, _new_state):
 func speed_adjust(move, look):
 	if not is_dodging:
 		if look:
-			var angle = abs(rad2deg(move.angle_to(look)))
+			var angle = abs(rad_to_deg(move.angle_to(look)))
 			if angle < 45:
 				master.speed = speed_max
 				master.anim_dur = 5

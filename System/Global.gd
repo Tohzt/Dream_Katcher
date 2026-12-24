@@ -1,14 +1,14 @@
 extends Node2D
 
-onready var z_mod = 10
+@onready var z_mod = 10
 
-onready var Player = load("res://Player/Player.tscn").instance()
-onready var Companion = load("res://Companion/Companion.tscn").instance()
-onready var Root = get_tree().root.get_node("Game")
-onready var View = get_viewport().get_size()
+@onready var Player = load("res://Player/Player.tscn").instantiate()
+@onready var Companion = load("res://Companion/Companion.tscn").instantiate()
+@onready var Root = get_tree().root.get_node("Game")
+@onready var View = get_viewport().get_size()
 
-onready var Grid: Vector2 = Vector2(20, 20)
-onready var Cell: Vector2 = Vector2(32, 32)
+@onready var Grid: Vector2 = Vector2(20, 20)
+@onready var Cell: Vector2 = Vector2(32, 32)
 
 """
 0.0 - VOID:		Used to set perimeter and impassible voids
@@ -19,7 +19,7 @@ onready var Cell: Vector2 = Vector2(32, 32)
 5.1 - Spikes: Inflict Damage
 
 """
-onready var Tilemap = [
+@onready var Tilemap = [
 	0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
 	0.0, 4.4, 4.4, 4.4, 1.1, 1.1, 1.1, 1.1, 1.1, 0.0, 0.0, 4.4, 4.4, 4.4, 1.1, 1.1, 1.1, 1.1, 1.1, 0.0, 
 	0.0, 4.4, 1.1, 1.1, 1.1, 1.1, 1.1, 1.1, 1.1, 0.0, 0.0, 4.4, 1.1, 1.1, 1.1, 1.1, 1.1, 1.1, 1.1, 0.0, 

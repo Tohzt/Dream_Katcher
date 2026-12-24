@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-onready var vitals = get_node("Vitals")
+@onready var vitals = get_node("Vitals")
 
 func _ready():
 	pass # Replace with function body.
